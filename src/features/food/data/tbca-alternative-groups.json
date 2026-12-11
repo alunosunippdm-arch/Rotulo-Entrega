@@ -1,0 +1,1356 @@
+{
+  "version": 1,
+  "description": "Grupos explícitos do Rótulo para comparar um critério. Não representam recomendação da TBCA nem equivalência para alergias ou dietas.",
+  "groups": [
+    {
+      "family": "Arroz",
+      "preparationCode": "cozido-sem-oleo-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0018A",
+          "name": "Arroz polido, cozido, s/ óleo, s/ sal, Brasil (média diferentes cultivares)"
+        },
+        {
+          "code": "BRC0016A",
+          "name": "Arroz, integral, cozido, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC1115A",
+          "name": "Arroz, basmati (jasmine), cozido, s/ óleo, s/ sal (dado importado)"
+        },
+        {
+          "code": "BRC1210A",
+          "name": "Arroz, parboilizado, cozido, s/ óleo, s/ sal (dado importado)"
+        },
+        {
+          "code": "BRC1211A",
+          "name": "Arroz, polido, glutionoso, cozido, s/ óleo, s/ sal (para sushi, Gohan) (dado importado)"
+        },
+        {
+          "code": "BRC1241A",
+          "name": "Arroz negro, cozido, s/ óleo, s/ sal (dado importado)"
+        },
+        {
+          "code": "BRC1242A",
+          "name": "Arroz vermelho, cozido, s/ óleo, s/ sal (dado importado)"
+        }
+      ]
+    },
+    {
+      "family": "Arroz",
+      "preparationCode": "cozido-oleo-cebola-alho-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0210A",
+          "name": "Arroz, integral, cozido, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0208A",
+          "name": "Arroz, polido, cozido, c/ óleo de soja, cebola e alho, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Feijão",
+      "preparationCode": "cozido-meio-grao-meio-caldo-sem-oleo-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0001T",
+          "name": "Feijão, carioca, cozido (50% grão e 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0006T",
+          "name": "Feijão, jalo, cozido (50% grão e 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0008T",
+          "name": "Feijão, preto, cozido (50% grão e 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0010T",
+          "name": "Feijão, rajado, cozido (50% grão 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0014T",
+          "name": "Feijão, roxo, cozido (50% grão e 50% caldo), s/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Leite de vaca UHT",
+      "preparationCode": "uht",
+      "foods": [
+        {
+          "code": "BRC0070G",
+          "name": "Leite, vaca, desnatado, UHT, Brasil"
+        },
+        {
+          "code": "BRC0044G",
+          "name": "Leite, vaca, integral, fluído, UHT, Brasil (média de diferentes amostras)"
+        },
+        {
+          "code": "BRC0046G",
+          "name": "Leite, vaca, semidesnatado, UHT, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Pão de forma",
+      "preparationCode": "forma",
+      "foods": [
+        {
+          "code": "BRC0003A",
+          "name": "Pão, forma, c/ farinha de trigo refinada, tradicional, Brasil (média de diferentes marcas)"
+        },
+        {
+          "code": "BRC0154A",
+          "name": "Pão, integral, c/ farinha de trigo refinada, c/ fibras, forma, Brasil"
+        },
+        {
+          "code": "BRC0155A",
+          "name": "Pão, integral, c/ farinha de trigo refinada, forma, Brasil (média de diferentes marcas)"
+        },
+        {
+          "code": "BRC0153A",
+          "name": "Pão, integral, c/ fibras, forma, Brasil"
+        },
+        {
+          "code": "BRC0150A",
+          "name": "Pão, c/ farinha de trigo refinada, fonte de fibra, forma (média de vários tipos), Brasil"
+        },
+        {
+          "code": "BRC0151A",
+          "name": "Pão, c/ farinha de trigo refinada, c/ aveia e soja, forma, Brasil"
+        },
+        {
+          "code": "BRC0145A",
+          "name": "Pão, c/ farinha de trigo refinada, glúten, forma, Brasil"
+        },
+        {
+          "code": "BRC0146A",
+          "name": "Pão, milho, forma"
+        },
+        {
+          "code": "BRC0157A",
+          "name": "Pão, trigo/centeio, preto, forma, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz",
+      "preparationCode": "cozido-oleo-soja-cebola-alho-com-sal",
+      "foods": [
+        {
+          "code": "BRC0209A",
+          "name": "Arroz polido, cozido, c/ óleo de soja, cebola e alho, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0211A",
+          "name": "Arroz, integral, cozido, c/ óleo, cebola e alho, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC1116A",
+          "name": "Arroz basmati (jasmim), cozido, c/ óleo de soja, cebola e alho, c/ sal (dado importado)"
+        },
+        {
+          "code": "BRC1238A",
+          "name": "Arroz parboilizado, cozido, c/ óleo de soja, cebola e alho, c/ sal (dado importado)"
+        }
+      ]
+    },
+    {
+      "family": "Arroz cru",
+      "preparationCode": "cru",
+      "foods": [
+        {
+          "code": "BRC0001A",
+          "name": "Arroz, polido, cru, Brasil (média de diferentes cultivares)"
+        },
+        {
+          "code": "BRC0017A",
+          "name": "Arroz, integral, cru, Brasil (média diferentes cultivares)"
+        }
+      ]
+    },
+    {
+      "family": "Feijão",
+      "preparationCode": "cozido-meio-grao-meio-caldo-oleo-cebola-alho-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0090T",
+          "name": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0107T",
+          "name": "Feijão, preto, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0099T",
+          "name": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Feijão",
+      "preparationCode": "cozido-meio-grao-meio-caldo-oleo-cebola-alho-com-sal",
+      "foods": [
+        {
+          "code": "BRC0091T",
+          "name": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo de soja, cebola e alho, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0108T",
+          "name": "Feijão, preto, cozido (50% grão e 50% caldo), c/ óleo e cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0100T",
+          "name": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Feijão",
+      "preparationCode": "cozido-meio-grao-meio-caldo-sem-oleo-com-sal",
+      "foods": [
+        {
+          "code": "BRC0003T",
+          "name": "Feijão, fradinho, cozido (50% grão e 50% caldo), s/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0258T",
+          "name": "Feijão, preto, cozido (50% grão e 50% caldo), s/ óleo, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Feijão drenado",
+      "preparationCode": "cozido-drenado-sem-oleo-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0254T",
+          "name": "Feijão, carioca, cozido, drenado, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0183T",
+          "name": "Feijão, preto, drenado, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0118T",
+          "name": "Feijão, fradinho (corda, caupi, massacar), cozido, drenado, s/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Feijão drenado",
+      "preparationCode": "cozido-drenado-sem-oleo-com-sal",
+      "foods": [
+        {
+          "code": "BRC0255T",
+          "name": "Feijão, carioca, cozido, drenado, s/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0184T",
+          "name": "Feijão, preto, drenado, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0119T",
+          "name": "Feijão, fradinho, cozido, drenado, s/ óleo, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Feijão cru",
+      "preparationCode": "cru",
+      "foods": [
+        {
+          "code": "BRC0027T",
+          "name": "Feijão, branco, cru, Brasil"
+        },
+        {
+          "code": "BRC0002T",
+          "name": "Feijão, carioca, cru, Brasil"
+        },
+        {
+          "code": "BRC0004T",
+          "name": "Feijão, fradinho (corda, caupi, massacar), cru, Brasil"
+        },
+        {
+          "code": "BRC0007T",
+          "name": "Feijão, jalo, cru, Brasil"
+        },
+        {
+          "code": "BRC0009T",
+          "name": "Feijão, preto, cru, Brasil"
+        },
+        {
+          "code": "BRC0011T",
+          "name": "Feijão, rajado, cru, Brasil"
+        },
+        {
+          "code": "BRC0013T",
+          "name": "Feijão, rosinha, cru, Brasil"
+        },
+        {
+          "code": "BRC0015T",
+          "name": "Feijão, roxo, cru, Brasil"
+        },
+        {
+          "code": "BRC0030T",
+          "name": "Feijão, vermelho, cru, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Iogurte natural",
+      "preparationCode": "natural-sem-misturas",
+      "foods": [
+        {
+          "code": "BRC0020G",
+          "name": "Iogurte, natural, Brasil (média de diferentes amostras)"
+        },
+        {
+          "code": "BRC0021G",
+          "name": "Iogurte, natural, Brasil"
+        },
+        {
+          "code": "BRC0022G",
+          "name": "Iogurte, natural, desnatado, Brasil"
+        },
+        {
+          "code": "BRC0023G",
+          "name": "Iogurte, natural, desnatado, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Iogurte com morango",
+      "preparationCode": "morango-sem-cereais",
+      "foods": [
+        {
+          "code": "BRC0017G",
+          "name": "Iogurte, integral, morango, Brasil"
+        },
+        {
+          "code": "BRC0018G",
+          "name": "Iogurte, integral, polpa de fruta, morango, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Leite de vaca sem lactose",
+      "preparationCode": "fluido-sem-lactose",
+      "foods": [
+        {
+          "code": "BRC0094N",
+          "name": "Leite, vaca, fluído, s/ lactose, integral"
+        },
+        {
+          "code": "BRC0139N",
+          "name": "Leite, vaca, fluído, s/ lactose, semidesnatado, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Pão sírio",
+      "preparationCode": "sirio",
+      "foods": [
+        {
+          "code": "BRC1048A",
+          "name": "Pão, sírio, farinha de trigo integral (dado importado)"
+        },
+        {
+          "code": "BRC0575A",
+          "name": "Pão, sírio, farinha de trigo refinada (dado importado)"
+        }
+      ]
+    },
+    {
+      "family": "Queijo Minas frescal",
+      "preparationCode": "frescal",
+      "foods": [
+        {
+          "code": "BRC0052G",
+          "name": "Queijo, Minas, frescal, Brasil"
+        },
+        {
+          "code": "BRC0036N",
+          "name": "Queijo, minas, frescal, light, Brasil"
+        },
+        {
+          "code": "BRC0037N",
+          "name": "Queijo, minas, frescal, light, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Queijo Minas padrão",
+      "preparationCode": "padrao",
+      "foods": [
+        {
+          "code": "BRC0056G",
+          "name": "Queijo, minas, padrão (média de diferentes amostras), Brasil"
+        },
+        {
+          "code": "BRC0058G",
+          "name": "Queijo, minas, padrão, Brasil"
+        },
+        {
+          "code": "BRC0039N",
+          "name": "Queijo, minas, padrão, light, Brasil"
+        },
+        {
+          "code": "BRC0038N",
+          "name": "Queijo, minas, padrão, zero % gordura, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Ricota",
+      "preparationCode": "ricota",
+      "foods": [
+        {
+          "code": "BRC0051G",
+          "name": "Queijo, ricota, Brasil"
+        },
+        {
+          "code": "BRC0075N",
+          "name": "Queijo, ricota, light, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Biscoito cream cracker",
+      "preparationCode": "cream-cracker",
+      "foods": [
+        {
+          "code": "BRC0060A",
+          "name": "Biscoito, salgado, cream cracker, Brasil"
+        },
+        {
+          "code": "BRC0061A",
+          "name": "Biscoito, salgado, cream cracker, Brasil"
+        },
+        {
+          "code": "BRC0201A",
+          "name": "Biscoito, salgado, cream cracker, Brasil"
+        },
+        {
+          "code": "BRC0059A",
+          "name": "Biscoito, salgado, cream cracker, integral, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Biscoito água e sal",
+      "preparationCode": "agua-e-sal",
+      "foods": [
+        {
+          "code": "BRC0057A",
+          "name": "Biscoito, salgado, água e sal, Brasil"
+        },
+        {
+          "code": "BRC0058A",
+          "name": "Biscoito, salgado, água e sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Biscoito doce simples",
+      "preparationCode": "maria-maisena",
+      "foods": [
+        {
+          "code": "BRC0200A",
+          "name": "Biscoito, doce, maisena (amido de milho), Brasil"
+        },
+        {
+          "code": "BRC0028A",
+          "name": "Biscoito, doce, Maria, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Biscoito amanteigado",
+      "preparationCode": "amanteigado-sem-recheio",
+      "foods": [
+        {
+          "code": "BRC0030A",
+          "name": "Biscoito, doce, amanteigado, banana c/ canela, Brasil"
+        },
+        {
+          "code": "BRC0039A",
+          "name": "Biscoito, doce, amanteigado, Brasil"
+        },
+        {
+          "code": "BRC0031A",
+          "name": "Biscoito, doce, amanteigado, chocolate, Brasil"
+        },
+        {
+          "code": "BRC0033A",
+          "name": "Biscoito, doce, amanteigado, coco, Brasil"
+        },
+        {
+          "code": "BRC0036A",
+          "name": "Biscoito, doce, amanteigado, leite, Brasil"
+        },
+        {
+          "code": "BRC0037A",
+          "name": "Biscoito, doce, amanteigado, leite, Brasil"
+        },
+        {
+          "code": "BRC0038A",
+          "name": "Biscoito, doce, amanteigado, manteiga, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Biscoito recheado",
+      "preparationCode": "recheado",
+      "foods": [
+        {
+          "code": "BRC0045A",
+          "name": "Biscoito, doce, recheado, chocolate, recheio sabor chocolate, Brasil"
+        },
+        {
+          "code": "BRC0044A",
+          "name": "Biscoito, doce, recheado, recheio sabor brigadeiro, Brasil"
+        },
+        {
+          "code": "BRC0046A",
+          "name": "Biscoito, doce, recheado, recheio sabor chocolate, Brasil"
+        },
+        {
+          "code": "BRC0047A",
+          "name": "Biscoito, doce, recheado, recheio sabor morango, Brasil"
+        },
+        {
+          "code": "BRC0048A",
+          "name": "Biscoito, doce, recheado, recheio sabor morango, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Biscoito wafer",
+      "preparationCode": "wafer",
+      "foods": [
+        {
+          "code": "BRC0050A",
+          "name": "Biscoito, doce, wafer, chocolate, recheio sabor chocolate e avelã, Brasil"
+        },
+        {
+          "code": "BRC0051A",
+          "name": "Biscoito, doce, wafer, recheio sabor chocolate, Brasil"
+        },
+        {
+          "code": "BRC0052A",
+          "name": "Biscoito, doce, wafer, recheio sabor chocolate, Brasil"
+        },
+        {
+          "code": "BRC0053A",
+          "name": "Biscoito, doce, wafer, recheio sabor morango, Brasil"
+        },
+        {
+          "code": "BRC0054A",
+          "name": "Biscoito, doce, wafer, recheio sabor nozes, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Aveia em flocos finos",
+      "preparationCode": "flocos-finos-nao-instantaneos",
+      "foods": [
+        {
+          "code": "BRC0024A",
+          "name": "Aveia, flocos, finos, Brasil"
+        },
+        {
+          "code": "BRC0026A",
+          "name": "Aveia, flocos, finos, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Banana",
+      "preparationCode": "in-natura",
+      "foods": [
+        {
+          "code": "BRC0006C",
+          "name": "Banana, in natura , Brasil (média diferentes variedades)"
+        },
+        {
+          "code": "BRC0007C",
+          "name": "Banana, var. Nanica (caturra ou dágua), in natura , Brasil"
+        },
+        {
+          "code": "BRC0009C",
+          "name": "Banana, maçã, in natura , Brasil"
+        },
+        {
+          "code": "BRC0010C",
+          "name": "Banana, ouro, in natura , Brasil"
+        },
+        {
+          "code": "BRC0011C",
+          "name": "Banana, prata, in natura , Brasil"
+        },
+        {
+          "code": "BRC0093C",
+          "name": "Banana, Figo, in natura , Brasil"
+        },
+        {
+          "code": "BRC0275C",
+          "name": "Banana, in natura , Brasil [média de 5 tipos - Nanica (caturra ou dágua), da Terra, Maçã, Ouro e Prata]"
+        }
+      ]
+    },
+    {
+      "family": "Maçã com casca",
+      "preparationCode": "in-natura-com-casca",
+      "foods": [
+        {
+          "code": "BRC0063C",
+          "name": "Maçã, Argentina, c/ casca, in natura , Brasil"
+        },
+        {
+          "code": "BRC0023C",
+          "name": "Maçã, c/ casca, in natura , Brasil (média diferentes variedades)"
+        },
+        {
+          "code": "BRC0064C",
+          "name": "Maçã, Fuji, c/ casca, in natura , Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Laranja",
+      "preparationCode": "in-natura",
+      "foods": [
+        {
+          "code": "BRC0017C",
+          "name": "Laranja, in natura , Brasil (média diferentes variedades)"
+        },
+        {
+          "code": "BRC0019C",
+          "name": "Laranja, Lima, in natura , Brasil"
+        },
+        {
+          "code": "BRC0020C",
+          "name": "Laranja, Pera, in natura , Brasil"
+        },
+        {
+          "code": "BRC0021C",
+          "name": "Laranja, Seleta, in natura , Brasil"
+        },
+        {
+          "code": "BRC0018C",
+          "name": "Laranja, var. Baía, in natura , Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Mamão",
+      "preparationCode": "polpa-in-natura",
+      "foods": [
+        {
+          "code": "BRC0045C",
+          "name": "Mamão, Formosa, polpa, in natura , Brasil"
+        },
+        {
+          "code": "BRC0044C",
+          "name": "Mamão, Papaia, polpa, in natura , Brasil"
+        },
+        {
+          "code": "BRC0024C",
+          "name": "Mamão, polpa, in natura , Brasil (média diferentes variedades)"
+        }
+      ]
+    },
+    {
+      "family": "Manga",
+      "preparationCode": "polpa-in-natura",
+      "foods": [
+        {
+          "code": "BRC0046C",
+          "name": "Manga, Haden, polpa, in natura , Brasil"
+        },
+        {
+          "code": "BRC0047C",
+          "name": "Manga, Palmer, polpa, in natura , Brasil"
+        },
+        {
+          "code": "BRC0025C",
+          "name": "Manga, polpa, in natura , Brasil (média diferentes variedades)"
+        },
+        {
+          "code": "BRC0048C",
+          "name": "Manga, Tommy Atkins, polpa, in natura , Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Pera com casca",
+      "preparationCode": "in-natura-com-casca",
+      "foods": [
+        {
+          "code": "BRC0052C",
+          "name": "Pera, ´Park´, c/ casca, in natura , Brasil"
+        },
+        {
+          "code": "BRC0053C",
+          "name": "Pera, ´Williams´, c/ casca, in natura , Brasil"
+        },
+        {
+          "code": "BRC0030C",
+          "name": "Pera, c/ casca, in natura , Brasil (média diferentes variedades)"
+        }
+      ]
+    },
+    {
+      "family": "Uva",
+      "preparationCode": "in-natura",
+      "foods": [
+        {
+          "code": "BRC0033C",
+          "name": "Uva, in natura , Brasil"
+        },
+        {
+          "code": "BRC0035C",
+          "name": "Uva, Rubi, in natura , Brasil"
+        },
+        {
+          "code": "BRC0034C",
+          "name": "Uva, var. Itália, in natura , Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Goiaba",
+      "preparationCode": "inteira-in-natura-com-casca",
+      "foods": [
+        {
+          "code": "BRC0015C",
+          "name": "Goiaba, branca, inteira, c/ casca, in natura , Brasil"
+        },
+        {
+          "code": "BRC0016C",
+          "name": "Goiaba, vermelha, inteira, c/ casca, in natura , Brasil (média diferentes amostras)"
+        }
+      ]
+    },
+    {
+      "family": "Uva-passa",
+      "preparationCode": "desidratada-sem-cobertura",
+      "foods": [
+        {
+          "code": "BRC0168C",
+          "name": "Uva, passa, branca, Brasil"
+        },
+        {
+          "code": "BRC0169C",
+          "name": "Uva, passa, preta, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz à grega",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0506A",
+          "name": "Arroz à grega, c/ arroz integral, c/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0503A",
+          "name": "Arroz à grega, c/ arroz polido, c/ óleo, c/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz à grega",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0858A",
+          "name": "Arroz à grega, c/ arroz integral, c/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0504A",
+          "name": "Arroz à grega, c/ arroz polido, c/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz caipira",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0511A",
+          "name": "Arroz caipira, c/ arroz integral, c/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0509A",
+          "name": "Arroz caipira, c/ arroz polido, c/ óleo, c/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz caipira",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0512A",
+          "name": "Arroz caipira, c/ arroz integral, c/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0510A",
+          "name": "Arroz caipira, c/ arroz polido, c/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com brócolis",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0547A",
+          "name": "Arroz com brócolis, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0545A",
+          "name": "Arroz com brócolis, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com brócolis",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0548A",
+          "name": "Arroz com brócolis, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0546A",
+          "name": "Arroz com brócolis, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com couve",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0551A",
+          "name": "Arroz com couve, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0549A",
+          "name": "Arroz com couve, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com couve",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0552A",
+          "name": "Arroz com couve, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0550A",
+          "name": "Arroz com couve, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com espinafre",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0934A",
+          "name": "Arroz com espinafre, c/ arroz integral, c/ sal (arroz integral, espinafre, c/ óleo de soja, c/ sal)"
+        },
+        {
+          "code": "BRC0932A",
+          "name": "Arroz com espinafre, c/ arroz polido, c/ sal (arroz polido, espinafre, c/ óleo de soja, c/ sal)"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com espinafre",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0935A",
+          "name": "Arroz com espinafre, c/ arroz integral, s/ sal (arroz , alho espinafre, c/ óleo de soja, s/ sal)"
+        },
+        {
+          "code": "BRC0933A",
+          "name": "Arroz com espinafre, c/ arroz polido, s/ sal (arroz polido, espinafre, c/ óleo de soja, s/ sal)"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com frango e pequi",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0724A",
+          "name": "Arroz com frango e pequi, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0722A",
+          "name": "Arroz com frango e pequi, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com frango e pequi",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0725A",
+          "name": "Arroz com frango e pequi, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0723A",
+          "name": "Arroz com frango e pequi, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com frango",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0543A",
+          "name": "Arroz com frango, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0541A",
+          "name": "Arroz com frango, c/ arroz polido, c/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com frango",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0544A",
+          "name": "Arroz com frango, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0542A",
+          "name": "Arroz com frango, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com frutos do mar",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0522A",
+          "name": "Arroz com frutos do mar, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0520A",
+          "name": "Arroz com frutos do mar, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com frutos do mar",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0523A",
+          "name": "Arroz com frutos do mar, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0521A",
+          "name": "Arroz com frutos do mar, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com jambu",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0720A",
+          "name": "Arroz com jambu, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0718A",
+          "name": "Arroz com jambu, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com jambu",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0721A",
+          "name": "Arroz com jambu, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0719A",
+          "name": "Arroz com jambu, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com legumes",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0526A",
+          "name": "Arroz com legumes, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0524A",
+          "name": "Arroz com legumes, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com legumes",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0527A",
+          "name": "Arroz com legumes, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0525A",
+          "name": "Arroz com legumes, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com linguiça",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0532A",
+          "name": "Arroz com linguiça, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0530A",
+          "name": "Arroz com linguiça, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com linguiça",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0533A",
+          "name": "Arroz com linguiça, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0531A",
+          "name": "Arroz com linguiça, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com nozes",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0534A",
+          "name": "Arroz com nozes, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0536A",
+          "name": "Arroz com nozes, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com nozes",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0535A",
+          "name": "Arroz com nozes, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0537A",
+          "name": "Arroz com nozes, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com peixe",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0518A",
+          "name": "Arroz com peixe, c/ arroz integral, c/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0516A",
+          "name": "Arroz com peixe, c/ arroz polido, c/ óleo, c/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com peixe",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0519A",
+          "name": "Arroz com peixe, c/ arroz integral, c/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0517A",
+          "name": "Arroz com peixe, c/ arroz polido, c/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com pequi",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0728A",
+          "name": "Arroz com pequi, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0726A",
+          "name": "Arroz com pequi, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz com pequi",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0729A",
+          "name": "Arroz com pequi, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0727A",
+          "name": "Arroz com pequi, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz de forno",
+      "preparationCode": "receita-com-sal",
+      "foods": [
+        {
+          "code": "BRC0555A",
+          "name": "Arroz de forno, c/ arroz integral, c/ sal"
+        },
+        {
+          "code": "BRC0553A",
+          "name": "Arroz de forno, c/ arroz polido, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Arroz de forno",
+      "preparationCode": "receita-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0556A",
+          "name": "Arroz de forno, c/ arroz integral, s/ sal"
+        },
+        {
+          "code": "BRC0554A",
+          "name": "Arroz de forno, c/ arroz polido, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão sem ovos",
+      "preparationCode": "cozido-drenado-sem-sal",
+      "foods": [
+        {
+          "code": "BRC0195A",
+          "name": "Macarrão, trigo, s/ ovos, cozido, drenado, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0229A",
+          "name": "Macarrão, trigo, integral, cozido, drenado, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão",
+      "preparationCode": "cozido-drenado-sem-oleo-com-sal",
+      "foods": [
+        {
+          "code": "BRC0834A",
+          "name": "Macarrão, farinha de trigo refinada, cozido, drenado, s/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0835A",
+          "name": "Macarrão, trigo, integral, cozido, drenado, s/ óleo, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão ao alho e óleo",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0214A",
+          "name": "Macarrão, trigo, c/ ovos, c/ alho e óleo, c/ sal"
+        },
+        {
+          "code": "BRC0231A",
+          "name": "Macarrão, trigo, integral, ao alho e óleo, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão ao molho branco",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0220A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho branco (leite, manteiga e farinha de trigo), c/ sal"
+        },
+        {
+          "code": "BRC0237A",
+          "name": "Macarrão, trigo, integral, c/ molho branco (leite, manteiga e farinha de trigo), c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão ao molho branco sem sal",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0219A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho branco (leite, manteiga e farinha de trigo), s/ sal"
+        },
+        {
+          "code": "BRC0236A",
+          "name": "Macarrão, trigo, integral, c/ molho branco (leite, manteiga e farinha de trigo), s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão ao molho de tomate",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0218A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0235A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão ao molho de tomate sem sal",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0217A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0234A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão ao pesto",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0909A",
+          "name": "Macarrão, trigo cozido, c/ molho pesto (azeite de oliva, queijo parmesão, manjericão, noz, alho, c/ pimenta-do-reino), c/ sal"
+        },
+        {
+          "code": "BRC0911A",
+          "name": "Macarrão, trigo integral cozido, c/ molho pesto (azeite de oliva, queijo parmesão, manjericão, noz, alho, c/ pimenta-do-reino), c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão ao pesto sem sal",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0910A",
+          "name": "Macarrão, trigo cozido, c/ molho pesto (azeite de oliva, queijo parmesão, manjericão, noz, alho, c/ pimenta-do-reino), s/ sal"
+        },
+        {
+          "code": "BRC0912A",
+          "name": "Macarrão, trigo integral cozido, c/ molho pesto (azeite de oliva, queijo parmesão, manjericão, noz, alho, c/ pimenta-do-reino), s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão com vegetais",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0596A",
+          "name": "Macarrão, farinha de trigo refinada, c/ vegetais, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0598A",
+          "name": "Macarrão, trigo integral, c/ vegetais, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão com vegetais sem sal",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0597A",
+          "name": "Macarrão, trigo, c/ vegetais, s/ sal"
+        },
+        {
+          "code": "BRC0599A",
+          "name": "Macarrão, trigo integral, c/ vegetais, s/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão com frango e cogumelos",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0604A",
+          "name": "Macarrão, trigo, c/ frango e cogumelos, c/ sal"
+        },
+        {
+          "code": "BRC0606A",
+          "name": "Macarrão, trigo, integral, c/ frango e cogumelos, c/ sal"
+        }
+      ]
+    },
+    {
+      "family": "Macarrão com frango e cogumelos sem sal",
+      "preparationCode": "mesma-receita",
+      "foods": [
+        {
+          "code": "BRC0605A",
+          "name": "Macarrão, trigo, c/ frango e cogumelos, s/ sal"
+        },
+        {
+          "code": "BRC0607A",
+          "name": "Macarrão, trigo, integral, c/ frango e cogumelos, s/ sal"
+        }
+      ]
+    }
+  ]
+}

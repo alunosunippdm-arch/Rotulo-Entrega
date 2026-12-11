@@ -1,0 +1,5006 @@
+{
+  "version": 2,
+  "description": "Fotografias ilustrativas e de categoria selecionadas para a base TBCA. Não representam a amostra analisada nem o preparo exato.",
+  "photos": [
+    {
+      "id": "morango",
+      "label": "Morango fresco",
+      "file": "morango.jpg",
+      "downloadURL": "https://www.publicdomainpictures.net/pictures/10000/velka/Untitled-1.jpg",
+      "sourceURL": "https://www.publicdomainpictures.net/en/view-image.php?image=9&picture=strawberry",
+      "author": "Petr Kratochvil",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0029C",
+          "name": "Morango, in natura , Brasil (média diferentes amostras)"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "banana",
+      "label": "Banana fresca",
+      "file": "banana.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bananas_%28white_background%29.jpg/960px-Bananas_%28white_background%29.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Bananas_(white_background).jpg",
+      "author": "Justus Blümer",
+      "license": "CC-BY-2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0006C",
+          "name": "Banana, in natura , Brasil (média diferentes variedades)"
+        },
+        {
+          "code": "BRC0007C",
+          "name": "Banana, var. Nanica (caturra ou dágua), in natura , Brasil"
+        },
+        {
+          "code": "BRC0009C",
+          "name": "Banana, maçã, in natura , Brasil"
+        },
+        {
+          "code": "BRC0010C",
+          "name": "Banana, ouro, in natura , Brasil"
+        },
+        {
+          "code": "BRC0011C",
+          "name": "Banana, prata, in natura , Brasil"
+        },
+        {
+          "code": "BRC0093C",
+          "name": "Banana, Figo, in natura , Brasil"
+        },
+        {
+          "code": "BRC0275C",
+          "name": "Banana, in natura , Brasil [média de 5 tipos - Nanica (caturra ou dágua), da Terra, Maçã, Ouro e Prata]"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "maca",
+      "label": "Maçã fresca com casca",
+      "file": "maca.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Red_Apple.jpg/960px-Red_Apple.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+      "author": "Abhijit Tembhekar",
+      "license": "CC-BY-2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0023C",
+          "name": "Maçã, c/ casca, in natura , Brasil (média diferentes variedades)"
+        },
+        {
+          "code": "BRC0063C",
+          "name": "Maçã, Argentina, c/ casca, in natura , Brasil"
+        },
+        {
+          "code": "BRC0064C",
+          "name": "Maçã, Fuji, c/ casca, in natura , Brasil"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "laranja",
+      "label": "Laranja fresca",
+      "file": "laranja.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Orange-Whole-%26-Split.jpg/960px-Orange-Whole-%26-Split.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Orange-Whole-&-Split.jpg",
+      "author": "Evan-Amos",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0017C",
+          "name": "Laranja, in natura , Brasil (média diferentes variedades)"
+        },
+        {
+          "code": "BRC0018C",
+          "name": "Laranja, var. Baía, in natura , Brasil"
+        },
+        {
+          "code": "BRC0019C",
+          "name": "Laranja, Lima, in natura , Brasil"
+        },
+        {
+          "code": "BRC0020C",
+          "name": "Laranja, Pera, in natura , Brasil"
+        },
+        {
+          "code": "BRC0021C",
+          "name": "Laranja, Seleta, in natura , Brasil"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "arroz-branco",
+      "label": "Arroz branco cozido",
+      "file": "arroz-branco.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/A_bowl_of_rice.jpg/960px-A_bowl_of_rice.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg",
+      "author": "Douglas Perkins",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0018A",
+          "name": "Arroz polido, cozido, s/ óleo, s/ sal, Brasil (média diferentes cultivares)"
+        },
+        {
+          "code": "BRC0208A",
+          "name": "Arroz, polido, cozido, c/ óleo de soja, cebola e alho, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0209A",
+          "name": "Arroz polido, cozido, c/ óleo de soja, cebola e alho, c/ sal, Brasil"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "arroz-integral",
+      "label": "Arroz integral cozido",
+      "file": "arroz-integral.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bowl_of_Cooked_Brown_Rice.jpg/960px-Bowl_of_Cooked_Brown_Rice.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Bowl_of_Cooked_Brown_Rice.jpg",
+      "author": "Ceeseven",
+      "license": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0016A",
+          "name": "Arroz, integral, cozido, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0210A",
+          "name": "Arroz, integral, cozido, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0211A",
+          "name": "Arroz, integral, cozido, c/ óleo, cebola e alho, c/ sal, Brasil"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "feijao",
+      "label": "Feijão cozido à brasileira",
+      "file": "feijao.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Feij%C3%A3o_%283577714826%29.jpg/960px-Feij%C3%A3o_%283577714826%29.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Feijão_(3577714826).jpg",
+      "author": "Marcelo Träsel",
+      "license": "CC-BY-SA-2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0001T",
+          "name": "Feijão, carioca, cozido (50% grão e 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0090T",
+          "name": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0091T",
+          "name": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo de soja, cebola e alho, c/ sal, Brasil"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "pao-forma",
+      "label": "Pão de forma",
+      "file": "pao-forma.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bread_slices.jpg/960px-Bread_slices.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Bread_slices.jpg",
+      "author": "Saral Shots",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0003A",
+          "name": "Pão, forma, c/ farinha de trigo refinada, tradicional, Brasil (média de diferentes marcas)"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "leite",
+      "label": "Leite em um copo",
+      "file": "leite.jpg",
+      "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Milk_glass.jpg",
+      "sourceURL": "https://commons.wikimedia.org/wiki/File:Milk_glass.jpg",
+      "author": "Stefan Kühn",
+      "license": "CC-BY-SA-3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Arquivo JPEG distribuído pela fonte, sem edição local. Exibido com proporção preservada em um quadro da interface.",
+      "foods": [
+        {
+          "code": "BRC0070G",
+          "name": "Leite, vaca, desnatado, UHT, Brasil"
+        },
+        {
+          "code": "BRC0044G",
+          "name": "Leite, vaca, integral, fluído, UHT, Brasil (média de diferentes amostras)"
+        },
+        {
+          "code": "BRC0046G",
+          "name": "Leite, vaca, semidesnatado, UHT, Brasil"
+        }
+      ],
+      "kind": "food"
+    },
+    {
+      "id": "commons-135532009",
+      "label": "salada de vegetais · salada",
+      "sourceTitle": "2023 Sałatka jarzynowa (1).jpg",
+      "file": "commons-135532009.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2023_Sa%C5%82atka_jarzynowa_%281%29.jpg/960px-2023_Sa%C5%82atka_jarzynowa_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=135532009",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0956B",
+          "name": "Salada de legumes, c/ maionese, c/ sal"
+        },
+        {
+          "code": "BRC0132B",
+          "name": "Salada de legumes, c/ maionese, s/ sal"
+        },
+        {
+          "code": "BRC0919B",
+          "name": "Salada de legumes, cozidos no vapor"
+        },
+        {
+          "code": "BRC0972B",
+          "name": "Salada de legumes, cozidos no vapor, c/ sal"
+        },
+        {
+          "code": "BRC0133B",
+          "name": "Salada de legumes, cozidos no vapor, s/ sal"
+        },
+        {
+          "code": "BRC1219B",
+          "name": "Salada Fatuche, c/ azeite de oliva, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0382B",
+          "name": "Salada, c/ arroz integral, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0435B",
+          "name": "Salada, c/ arroz integral, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0434B",
+          "name": "Salada, c/ arroz polido, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0415B",
+          "name": "Salada, abóbora cabotian (japonesa) cozida, cebola, salsa, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0416B",
+          "name": "Salada, abóbora cabotian (japonesa) cozida, cebola, salsa, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC0459B",
+          "name": "Salada, abóbora cabotian (japonesa) cozida, cebola, salsa, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0975B",
+          "name": "Salada, acelga, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC1073B",
+          "name": "Salada, acelga, c/ tomate, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0663B",
+          "name": "Salada, acelga, crua, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0665B",
+          "name": "Salada, acelga, crua, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0666B",
+          "name": "Salada, acelga, crua, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0668B",
+          "name": "Salada, acelga, crua, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0664B",
+          "name": "Salada, acelga, crua, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0667B",
+          "name": "Salada, acelga, crua, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0188B",
+          "name": "Salada, agrião, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0187B",
+          "name": "Salada, agrião, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0669B",
+          "name": "Salada, agrião, cru, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0671B",
+          "name": "Salada, agrião, cru, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0672B",
+          "name": "Salada, agrião, cru, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0670B",
+          "name": "Salada, agrião, cru, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0673B",
+          "name": "Salada, agrião, cru, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0591B",
+          "name": "Salada, alface americana, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0593B",
+          "name": "Salada, alface americana, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0594B",
+          "name": "Salada, alface americana, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0596B",
+          "name": "Salada, alface americana, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0986B",
+          "name": "Salada, alface americana, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0592B",
+          "name": "Salada, alface americana, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0595B",
+          "name": "Salada, alface americana, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0610B",
+          "name": "Salada, alface americana, tomate, palmito, azeitona preta, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0613B",
+          "name": "Salada, alface americana, tomate, palmito, azeitona preta, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0614B",
+          "name": "Salada, alface americana, tomate, palmito, azeitona preta, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0611B",
+          "name": "Salada, alface americana, tomate, palmito, azeitona preta, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0615B",
+          "name": "Salada, alface americana, tomate, palmito, azeitona preta, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0579B",
+          "name": "Salada, alface crespa, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0581B",
+          "name": "Salada, alface crespa, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0582B",
+          "name": "Salada, alface crespa, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0584B",
+          "name": "Salada, alface crespa, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0984B",
+          "name": "Salada, alface crespa, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0580B",
+          "name": "Salada, alface crespa, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0583B",
+          "name": "Salada, alface crespa, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0585B",
+          "name": "Salada, alface lisa, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0587B",
+          "name": "Salada, alface lisa, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0588B",
+          "name": "Salada, alface lisa, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0590B",
+          "name": "Salada, alface lisa, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0985B",
+          "name": "Salada, alface lisa, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0586B",
+          "name": "Salada, alface lisa, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0589B",
+          "name": "Salada, alface lisa, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC1021B",
+          "name": "Salada, alface roxa, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC1067B",
+          "name": "Salada, alface, c/ beterraba crua, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC1068B",
+          "name": "Salada, alface, c/ cebola, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC1062B",
+          "name": "Salada, alface, c/ couve e tomate, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC1095B",
+          "name": "Salada, alface, c/ pepino, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC1189B",
+          "name": "Salada, alface, c/ rúcula e pepino, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0190B",
+          "name": "Salada, almeirão, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0189B",
+          "name": "Salada, almeirão, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0658B",
+          "name": "Salada, almeirão, cru, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0660B",
+          "name": "Salada, almeirão, cru, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0661B",
+          "name": "Salada, almeirão, cru, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0659B",
+          "name": "Salada, almeirão, cru, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0662B",
+          "name": "Salada, almeirão, cru, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0414B",
+          "name": "Salada, Americana, c/ sal"
+        },
+        {
+          "code": "BRC0458B",
+          "name": "Salada, Americana, s/ sal"
+        },
+        {
+          "code": "BRC0196B",
+          "name": "Salada, berinjela, c/ casca, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0195B",
+          "name": "Salada, berinjela, c/ casca, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0679B",
+          "name": "Salada, beterraba cozida, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0490B",
+          "name": "Salada, beterraba cozida, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0973B",
+          "name": "Salada, beterraba cozida, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0493B",
+          "name": "Salada, beterraba cozida, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0489B",
+          "name": "Salada, beterraba cozida, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0494B",
+          "name": "Salada, beterraba cozida, cebola, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0496B",
+          "name": "Salada, beterraba cozida, cebola, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0497B",
+          "name": "Salada, beterraba cozida, cebola, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0499B",
+          "name": "Salada, beterraba cozida, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0495B",
+          "name": "Salada, beterraba cozida, cebola, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0498B",
+          "name": "Salada, beterraba cozida, cebola, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0974B",
+          "name": "Salada, beterraba cozida,cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0674B",
+          "name": "Salada, beterraba crua, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0676B",
+          "name": "Salada, beterraba crua, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0675B",
+          "name": "Salada, beterraba crua, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0491B",
+          "name": "Salada, beterraba, cozida, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0492B",
+          "name": "Salada, beterraba, cozida, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0677B",
+          "name": "Salada, beterraba, crua, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0324B",
+          "name": "Salada, beterraba, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0678B",
+          "name": "Salada, beterraba, crua, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0325B",
+          "name": "Salada, beterrraba, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0644B",
+          "name": "Salada, brócolis cozido, tomate, queijo minas, azeitona, cebola, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0646B",
+          "name": "Salada, brócolis cozido, tomate, queijo minas, azeitona, cebola, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0647B",
+          "name": "Salada, brócolis cozido, tomate, queijo minas, azeitona, cebola, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0649B",
+          "name": "Salada, brócolis cozido, tomate, queijo minas, azeitona, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0645B",
+          "name": "Salada, brócolis cozido, tomate, queijo minas, azeitona, cebola, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0648B",
+          "name": "Salada, brócolis cozido, tomate, queijo minas, azeitona, cebola, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0639B",
+          "name": "Salada, brócolis, cozido, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0641B",
+          "name": "Salada, brócolis, cozido, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0642B",
+          "name": "Salada, brócolis, cozido, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0640B",
+          "name": "Salada, brócolis, cozido, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0643B",
+          "name": "Salada, brócolis, cozido, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0192B",
+          "name": "Salada, brócolis, flor, cozido, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0191B",
+          "name": "Salada, brócolis, flor, cozido, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0990B",
+          "name": "Salada, brócolis, tomate, queijo minas, azeitona, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0433B",
+          "name": "Salada, c/ arroz integral, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC0381B",
+          "name": "Salada, c/ arroz polido, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0432B",
+          "name": "Salada, c/ arroz polido, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC0374B",
+          "name": "Salada, Caesar, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0198B",
+          "name": "Salada, cebola, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0197B",
+          "name": "Salada, cebola, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0508B",
+          "name": "Salada, cenoura cozida, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0976B",
+          "name": "Salada, cenoura cozida, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0506B",
+          "name": "Salada, cenoura cozida, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0513B",
+          "name": "Salada, cenoura cozida, cebola, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0514B",
+          "name": "Salada, cenoura cozida, cebola, c/ molho de salada - salsa, vinagre de maçã , azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0510B",
+          "name": "Salada, cenoura cozida, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0516B",
+          "name": "Salada, cenoura cozida, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0977B",
+          "name": "Salada, cenoura cozida, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0512B",
+          "name": "Salada, cenoura cozida, cebola, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0515B",
+          "name": "Salada, cenoura cozida, cebola, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0509B",
+          "name": "Salada, cenoura cozida, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0505B",
+          "name": "Salada, cenoura, cozida, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0507B",
+          "name": "Salada, cenoura, cozida, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0511B",
+          "name": "Salada, cenoura, cozida, cebola, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0500B",
+          "name": "Salada, cenoura, crua, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0502B",
+          "name": "Salada, cenoura, crua, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0503B",
+          "name": "Salada, cenoura, crua, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0339B",
+          "name": "Salada, cenoura, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0338B",
+          "name": "Salada, cenoura, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0501B",
+          "name": "Salada, cenoura, crua, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0504B",
+          "name": "Salada, cenoura, crua, s/ tempero, s/ sal"
+        },
+        {
+          "code": "BRC0597B",
+          "name": "Salada, chicória, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0599B",
+          "name": "Salada, chicória, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0600B",
+          "name": "Salada, chicória, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0602B",
+          "name": "Salada, chicória, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva) s/ sal"
+        },
+        {
+          "code": "BRC0987B",
+          "name": "Salada, chicória, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0598B",
+          "name": "Salada, chicória, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0419B",
+          "name": "Salada, chicória, cenoura cozida, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0420B",
+          "name": "Salada, chicória, cenoura cozida, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0206B",
+          "name": "Salada, chicória, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0205B",
+          "name": "Salada, chicória, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0601B",
+          "name": "Salada, chicória, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0988B",
+          "name": "Salada, chuchu cozido, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0562B",
+          "name": "Salada, chuchu, cebola, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0564B",
+          "name": "Salada, chuchu, cebola, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0565B",
+          "name": "Salada, chuchu, cebola, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0566B",
+          "name": "Salada, chuchu, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0563B",
+          "name": "Salada, chuchu, cebola, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0567B",
+          "name": "Salada, chuchu, cebola, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0194B",
+          "name": "Salada, chuchu, s/ casca, cozido, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0193B",
+          "name": "Salada, chuchu, s/ casca, cozido, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0517B",
+          "name": "Salada, couve crua, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0519B",
+          "name": "Salada, couve crua, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0520B",
+          "name": "Salada, couve crua, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0518B",
+          "name": "Salada, couve crua, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0521B",
+          "name": "Salada, couve crua, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0568B",
+          "name": "Salada, couve-flor, cozida, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0570B",
+          "name": "Salada, couve-flor, cozida, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0571B",
+          "name": "Salada, couve-flor, cozida, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0182B",
+          "name": "Salada, couve-flor, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0181B",
+          "name": "Salada, couve-flor, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0569B",
+          "name": "Salada, couve-flor, cozida, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0572B",
+          "name": "Salada, couve-flor, cozida, s/ óleo s/ sal"
+        },
+        {
+          "code": "BRC0174B",
+          "name": "Salada, couve, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0173B",
+          "name": "Salada, couve, crua, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0983B",
+          "name": "Salada, escarola, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0573B",
+          "name": "Salada, escarola, crua, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0575B",
+          "name": "Salada, escarola, crua, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0576B",
+          "name": "Salada, escarola, crua, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0578B",
+          "name": "Salada, escarola, crua, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0574B",
+          "name": "Salada, escarola, crua, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0577B",
+          "name": "Salada, escarola, crua, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0603B",
+          "name": "Salada, espinafre refogado, tomate, queijo minas, noz, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0605B",
+          "name": "Salada, espinafre refogado, tomate, queijo minas, noz, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0606B",
+          "name": "Salada, espinafre refogado, tomate, queijo minas, noz, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0604B",
+          "name": "Salada, espinafre refogado, tomate, queijo minas, noz, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0607B",
+          "name": "Salada, espinafre refogado, tomate, queijo minas, noz, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0184B",
+          "name": "Salada, espinafre, folha, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0183B",
+          "name": "Salada, espinafre, folha, cozida, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0403B",
+          "name": "Salada, folhas e vegetais, c/ azeite de oliva e c/ sal"
+        },
+        {
+          "code": "BRC0452B",
+          "name": "Salada, folhas e vegetais, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC0454B",
+          "name": "Salada, folhas e vegetais, c/ muçarela de búfala, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC0455B",
+          "name": "Salada, folhas e vegetais, c/ muçarela de búfala, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0404B",
+          "name": "Salada, folhas e vegetais, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0405B",
+          "name": "Salada, folhas e vegetais, c/ óleo de soja, s/ sal"
+        },
+        {
+          "code": "BRC0406B",
+          "name": "Salada, folhas e vegetais, muçarela de búfala, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0453B",
+          "name": "Salada, folhas e vegetais, s/ óleo e s/ sal"
+        },
+        {
+          "code": "BRC0391B",
+          "name": "Salada, folhas, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0397B",
+          "name": "Salada, folhas, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0399B",
+          "name": "Salada, folhas, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0400B",
+          "name": "Salada, folhas, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0394B",
+          "name": "Salada, folhas, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0393B",
+          "name": "Salada, folhas, c/ molho para salada, c/ sal"
+        },
+        {
+          "code": "BRC0392B",
+          "name": "Salada, folhas, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0398B",
+          "name": "Salada, folhas, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0401B",
+          "name": "Salada, folhas, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0395B",
+          "name": "Salada, folhas, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0412B",
+          "name": "Salada, legumes com maionese, c/ sal"
+        },
+        {
+          "code": "BRC0456B",
+          "name": "Salada, legumes com maionese, s/ sal"
+        },
+        {
+          "code": "BRC0369B",
+          "name": "Salada, legumes cozidos (cenoura, couve-flor, vagem), c/ azeite de oliva, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0370B",
+          "name": "Salada, legumes cozidos (cenoura, couve-flor, vagem), c/ óleo de soja, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0373B",
+          "name": "Salada, legumes cozidos (cenoura, couve-flor, vagem), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0366B",
+          "name": "Salada, legumes cozidos, c/ molho de salada, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0371B",
+          "name": "Salada, legumes cozidos, c/ molho de salada, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0372B",
+          "name": "Salada, legumes cozidos, c/ molho de salada, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0367B",
+          "name": "Salada, legumes cozidos, c/ molho para salada, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0368B",
+          "name": "Salada, legumes cozidos, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0254B",
+          "name": "Salada, maxixe, maduro, c/ casca, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e azeite), c/ sal"
+        },
+        {
+          "code": "BRC0253B",
+          "name": "Salada, maxixe, maduro, c/ casca, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e azeite), s/ sal"
+        },
+        {
+          "code": "BRC0992B",
+          "name": "Salada, nabo, cenoura e beterraba crua, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0421B",
+          "name": "Salada, nabo, cenoura, chuchu, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0422B",
+          "name": "Salada, nabo, cenoura, chuchu, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0608B",
+          "name": "Salada, palmito, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0609B",
+          "name": "Salada, palmito, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0612B",
+          "name": "Salada, palmito, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0522B",
+          "name": "Salada, pepino, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0524B",
+          "name": "Salada, pepino, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0525B",
+          "name": "Salada, pepino, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0527B",
+          "name": "Salada, pepino, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0978B",
+          "name": "Salada, pepino, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0523B",
+          "name": "Salada, pepino, c/ óleo de soja, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0528B",
+          "name": "Salada, pepino, cebola, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0530B",
+          "name": "Salada, pepino, cebola, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0531B",
+          "name": "Salada, pepino, cebola, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0533B",
+          "name": "Salada, pepino, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0979B",
+          "name": "Salada, pepino, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0529B",
+          "name": "Salada, pepino, cebola, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0532B",
+          "name": "Salada, pepino, cebola, s/ óleo s/ sal"
+        },
+        {
+          "code": "BRC0526B",
+          "name": "Salada, pepino, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0540B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0542B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0543B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0541B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0545B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, cebola, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0547B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, cebola, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0548B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, cebola, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0549B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0546B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, cebola, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0544B",
+          "name": "Salada, pimentão verde, amarelo e vermelho crus, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0550B",
+          "name": "Salada, pimentão verde, amarelo e vermelho, cebola, crus, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0710B",
+          "name": "Salada, pimentão verde, amarelo, vermelho assados, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0711B",
+          "name": "Salada, pimentão verde, amarelo, vermelho assados, c/ molho de salada - salsa, vinagre, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0712B",
+          "name": "Salada, pimentão verde, amarelo, vermelho assados, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0708B",
+          "name": "Salada, pimentão verde, amarelo, vermelho assados, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0709B",
+          "name": "Salada, pimentão verde, amarelo, vermelho assados, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0981B",
+          "name": "Salada, pimentão verde, amarelo, vermelho, cebola, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0980B",
+          "name": "Salada, pimentão verde, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0534B",
+          "name": "Salada, pimentão verde, cru, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0536B",
+          "name": "Salada, pimentão verde, cru, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0537B",
+          "name": "Salada, pimentão verde, cru, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0539B",
+          "name": "Salada, pimentão verde, cru, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0535B",
+          "name": "Salada, pimentão verde, cru, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0538B",
+          "name": "Salada, pimentão verde, cru, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC1015B",
+          "name": "Salada, primavera, c/ sal"
+        },
+        {
+          "code": "BRC1016B",
+          "name": "Salada, primavera, s/ sal"
+        },
+        {
+          "code": "BRC0622B",
+          "name": "Salada, rabanete, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0319B",
+          "name": "Salada, rabanete, c/ casca, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0318B",
+          "name": "Salada, rabanete, c/ casca, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0624B",
+          "name": "Salada, rabanete, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0625B",
+          "name": "Salada, rabanete, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0623B",
+          "name": "Salada, rabanete, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0626B",
+          "name": "Salada, rabanete, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC1013B",
+          "name": "Salada, repolho branco, c/ maionese, c/ uva passa, c/ sal"
+        },
+        {
+          "code": "BRC1014B",
+          "name": "Salada, repolho branco, c/ maionese, c/ uva passa, s/ sal"
+        },
+        {
+          "code": "BRC0627B",
+          "name": "Salada, repolho roxo cru, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0629B",
+          "name": "Salada, repolho roxo cru, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0630B",
+          "name": "Salada, repolho roxo cru, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0632B",
+          "name": "Salada, repolho roxo cru, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0628B",
+          "name": "Salada, repolho roxo cru, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0631B",
+          "name": "Salada, repolho roxo cru, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC1028B",
+          "name": "Salada, repolho roxo, cru, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC1029B",
+          "name": "Salada, repolho roxo, cru, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC0982B",
+          "name": "Salada, repolho verde cru, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0551B",
+          "name": "Salada, repolho, branco, cru, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0553B",
+          "name": "Salada, repolho, branco, cru, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0554B",
+          "name": "Salada, repolho, branco, cru, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0186B",
+          "name": "Salada, repolho, branco, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal"
+        },
+        {
+          "code": "BRC0185B",
+          "name": "Salada, repolho, branco, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), s/ sal"
+        },
+        {
+          "code": "BRC0552B",
+          "name": "Salada, repolho, branco, cru, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0555B",
+          "name": "Salada, repolho, branco, cru, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC1069B",
+          "name": "Salada, repolho, c/ tomate, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0423B",
+          "name": "Salada, repolho, vagem cozida, tomate, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0424B",
+          "name": "Salada, repolho, vagem cozida, tomate, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0633B",
+          "name": "Salada, rúcula, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0635B",
+          "name": "Salada, rúcula, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0636B",
+          "name": "Salada, rúcula, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0638B",
+          "name": "Salada, rúcula, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0991B",
+          "name": "Salada, rúcula, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0634B",
+          "name": "Salada, rúcula, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0637B",
+          "name": "Salada, rúcula, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0193T",
+          "name": "Salada, soja, c/ molho vinagrete (tomate, cebola, salsa, vinagre e azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0557B",
+          "name": "Salada, tomate, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0559B",
+          "name": "Salada, tomate, c/ molho de salada - salsa, suco de limão, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0560B",
+          "name": "Salada, tomate, c/ molho de salada - salsa, vinagre de maçã, azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0558B",
+          "name": "Salada, tomate, c/ óleo de soja, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0561B",
+          "name": "Salada, tomate, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0656B",
+          "name": "Salada, trigo em grão, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0657B",
+          "name": "Salada, trigo em grão, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC0428B",
+          "name": "Salada, vegetais assados, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0429B",
+          "name": "Salada, vegetais assados, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0430B",
+          "name": "Salada, vegetais assados, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0993B",
+          "name": "Salada, vegetais cozidos - brócolos, cenoura, couve-flor, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), c/ sal"
+        },
+        {
+          "code": "BRC0989B",
+          "name": "Salada, vegetais cozidos - brócolos, cenoura,couve-flor, c/ molho vinagrete (tomate, cebola, salsa, vinagre, azeite de oliva), s/ sal"
+        },
+        {
+          "code": "BRC0650B",
+          "name": "Salada, vegetais cozidos, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0652B",
+          "name": "Salada, vegetais cozidos, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0653B",
+          "name": "Salada, vegetais cozidos, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0654B",
+          "name": "Salada, vegetais cozidos, c/ molho vinagrete, c/ sal"
+        },
+        {
+          "code": "BRC0651B",
+          "name": "Salada, vegetais cozidos, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0655B",
+          "name": "Salada, vegetais cozidos, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0376B",
+          "name": "Salada, vegetais crus (tomate, alface, cebola), c/ azeite de oliva, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0425B",
+          "name": "Salada, vegetais crus, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0407B",
+          "name": "Salada, vegetais crus, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0616B",
+          "name": "Salada, vegetais crus, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0410B",
+          "name": "Salada, vegetais crus, c/ molho de salada , c/ sal"
+        },
+        {
+          "code": "BRC0378B",
+          "name": "Salada, vegetais crus, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0379B",
+          "name": "Salada, vegetais crus, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0409B",
+          "name": "Salada, vegetais crus, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0619B",
+          "name": "Salada, vegetais crus, c/ molho de salada, c/ sal"
+        },
+        {
+          "code": "BRC0621B",
+          "name": "Salada, vegetais crus, c/ molho vinagrete, c/ sal"
+        },
+        {
+          "code": "BRC0408B",
+          "name": "Salada, vegetais crus, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0426B",
+          "name": "Salada, vegetais crus, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0617B",
+          "name": "Salada, vegetais crus, c/ óleo de soja, c/ sal"
+        },
+        {
+          "code": "BRC0377B",
+          "name": "Salada, vegetais crus, c/ óleo de soja, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0618B",
+          "name": "Salada, vegetais crus, c/ suco de limão, c/ azeite de oliva, c/ sal"
+        },
+        {
+          "code": "BRC0411B",
+          "name": "Salada, vegetais crus, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0427B",
+          "name": "Salada, vegetais crus, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0620B",
+          "name": "Salada, vegetais crus, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0380B",
+          "name": "Salada, vegetais crus, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0375B",
+          "name": "Salada, Waldorf, c/ maionese, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0431B",
+          "name": "Salada, Waldorf, s/ sal"
+        }
+      ]
+    },
+    {
+      "id": "commons-88742465",
+      "label": "carne bovina · grelhado",
+      "sourceTitle": "Grilled beef innards 3.jpg",
+      "file": "commons-88742465.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Grilled_beef_innards_3.jpg/960px-Grilled_beef_innards_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=88742465",
+      "author": "chomjong",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0613F",
+          "name": "Carne, boi, alcatra, grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0324F",
+          "name": "Carne, boi, capa de contra-filé, c/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0322F",
+          "name": "Carne, boi, capa de contra-filé, c/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0323F",
+          "name": "Carne, boi, capa de contra-filé, c/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0319F",
+          "name": "Carne, boi, capa de contra-filé, c/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0320F",
+          "name": "Carne, boi, capa de contra-filé, c/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0321F",
+          "name": "Carne, boi, capa de contra-filé, c/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0028F",
+          "name": "Carne, boi, capa de contra-filé, c/ gordura, grelhada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0333F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0331F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0332F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0328F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0327F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0329F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0330F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0325F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ óleo e cebola, c/ sal"
+        },
+        {
+          "code": "BRC0326F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, c/ óleo e cebola, s/ sal"
+        },
+        {
+          "code": "BRC0029F",
+          "name": "Carne, boi, capa de contra-filé, s/ gordura, grelhada, s/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0023F",
+          "name": "Carne, boi, contra-filé, grelhado, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0350F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0346F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0345F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0347F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0348F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0351F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0344F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ óleo e cebola, s/ sal"
+        },
+        {
+          "code": "BRC0031F",
+          "name": "Carne, boi, contra-filé, s/ gordura, grelhada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0623F",
+          "name": "Carne, boi, contrafilé, s/ gordura, grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0727F",
+          "name": "Carne, boi, de primeira (alcatra, contrafilé, coxão mole, filé mignon, lagarto, patinho), cozida/grelhada/assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0380F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0381F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0376F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0378F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0379F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0382F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0374F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0375F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0602F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0595F",
+          "name": "Carne, boi, filé mignon, s/ gordura, grelhada/assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0409F",
+          "name": "Carne, boi, maminha, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0410F",
+          "name": "Carne, boi, maminha, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0406F",
+          "name": "Carne, boi, maminha, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0405F",
+          "name": "Carne, boi, maminha, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0407F",
+          "name": "Carne, boi, maminha, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0408F",
+          "name": "Carne, boi, maminha, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0411F",
+          "name": "Carne, boi, maminha, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0403F",
+          "name": "Carne, boi, maminha, grelhada, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0404F",
+          "name": "Carne, boi, maminha, grelhada, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0819F",
+          "name": "Carne, boi, maminha, grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0816F",
+          "name": "Carne, boi, maminha, grelhada/assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0932F",
+          "name": "Carne, boi, miolo de alcatra (baby beef), grelhada/assada, s/ óleo, c/ molho roti (caldo de carne, água, vinho tinto, farinha de trigo, manteiga, tomilho, c/ pimenta-do-reino), c/ sal"
+        },
+        {
+          "code": "BRC0933F",
+          "name": "Carne, boi, miolo de alcatra (baby beef), grelhada/assada, s/ óleo, c/ molho roti (caldo de carne, água, vinho tinto, farinha de trigo, manteiga, tomilho, c/ pimenta-do-reino), s/ sal"
+        },
+        {
+          "code": "BRC0606F",
+          "name": "Carne, boi, miolo de alcatra, grelhada/assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0418F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0419F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0415F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0414F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0416F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0417F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0420F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0412F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0413F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0042F",
+          "name": "Carne, boi, miolo de alcatra, s/ gordura, grelhada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0447F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0448F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0444F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0443F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0445F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0446F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0449F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0441F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0442F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0045F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0640F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0639F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0632F",
+          "name": "Carne, boi, patinho, s/ gordura, grelhada/assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0461F",
+          "name": "Carne, boi, picanha, c/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0462F",
+          "name": "Carne, boi, picanha, c/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0463F",
+          "name": "Carne, boi, picanha, c/ gordura, grelhada, c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0459F",
+          "name": "Carne, boi, picanha, c/ gordura, grelhada, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0460F",
+          "name": "Carne, boi, picanha, c/ gordura, grelhada, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0047F",
+          "name": "Carne, boi, picanha, c/ gordura, grelhada, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0823F",
+          "name": "Carne, boi, picanha, grelhada/assada, s/ óleo, c/ sal (média de amostras c/ e s/ gordura)"
+        },
+        {
+          "code": "BRC0822F",
+          "name": "Carne, boi, picanha, grelhada/assada, s/ óleo, s/ sal (média de amostras c/ e s/ gordura), Brasil"
+        },
+        {
+          "code": "BRC0466F",
+          "name": "Carne, boi, picanha, s/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0467F",
+          "name": "Carne, boi, picanha, s/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0468F",
+          "name": "Carne, boi, picanha, s/ gordura, grelhada, c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0464F",
+          "name": "Carne, boi, picanha, s/ gordura, grelhada, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0465F",
+          "name": "Carne, boi, picanha, s/ gordura, grelhada, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0048F",
+          "name": "Carne, boi, picanha, s/ gordura, grelhada, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0276F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0277F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0273F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0272F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0274F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda) , c/ sal"
+        },
+        {
+          "code": "BRC0275F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0278F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0279F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0270F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ óleo e cebola, c/ sal"
+        },
+        {
+          "code": "BRC0271F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ óleo e cebola, s/ sal"
+        },
+        {
+          "code": "BRC0267F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0268F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0269F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0020F",
+          "name": "Carne, boi, quarto traseiro, c/ gordura, grelhada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0289F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0290F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0286F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0285F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0287F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0288F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0283F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ óleo e cebola, c/ sal"
+        },
+        {
+          "code": "BRC0284F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ óleo e cebola, s/ sal"
+        },
+        {
+          "code": "BRC0280F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0281F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0282F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0021F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, grelhada, s/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-23126028",
+      "label": "sanduíche de queijo · sanduiche",
+      "sourceTitle": "Grilled cheese sandwich with roasted tomato soup.jpg",
+      "file": "commons-23126028.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Grilled_cheese_sandwich_with_roasted_tomato_soup.jpg/960px-Grilled_cheese_sandwich_with_roasted_tomato_soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=23126028",
+      "author": "jeffreyw",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0285A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo prato* e maionese, Brasil"
+        },
+        {
+          "code": "BRC0283A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo prato* e margarina*, Brasil"
+        },
+        {
+          "code": "BRC0286A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo prato*, Brasil"
+        },
+        {
+          "code": "BRC0288A",
+          "name": "Sanduíche, queijo quente, pão francês* (cacetinho, de sal, média), c/ queijo prato* e maionese, Brasil"
+        },
+        {
+          "code": "BRC0289A",
+          "name": "Sanduíche, queijo quente, pão francês* (cacetinho, de sal, média), c/ queijo prato*, Brasil"
+        },
+        {
+          "code": "BRC0383A",
+          "name": "Sanduíche, baguete, c/ queijo muçarela, alface, tomate e mortadela"
+        },
+        {
+          "code": "BRC0387A",
+          "name": "Sanduíche, baguete, c/ queijo muçarela, alface, tomate e salame"
+        },
+        {
+          "code": "BRC0010M",
+          "name": "Sanduíche, Double Whopper, c/ queijo, Burguer King (dado importado)"
+        },
+        {
+          "code": "BRC1141A",
+          "name": "Sanduíche, pão ciabatta, c/ tofu, queijo vegetal de castanha de caju, molho pesto de manjericão, pasta de abacate, cebola caramelizada, tomate seco, molho de pimenta e orégano"
+        },
+        {
+          "code": "BRC0331A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado e queijo minas"
+        },
+        {
+          "code": "BRC0343A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado e queijo muçarela"
+        },
+        {
+          "code": "BRC0355A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado e queijo prato"
+        },
+        {
+          "code": "BRC0330A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo minas, c/ maionese"
+        },
+        {
+          "code": "BRC0332A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo minas, c/ manteiga"
+        },
+        {
+          "code": "BRC0338A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo minas, c/ margarina"
+        },
+        {
+          "code": "BRC0342A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo muçarela, c/ maionese"
+        },
+        {
+          "code": "BRC0344A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo muçarela, c/ manteiga"
+        },
+        {
+          "code": "BRC0350A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo muçarela, c/ margarina"
+        },
+        {
+          "code": "BRC0354A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo prato, c/ maionese"
+        },
+        {
+          "code": "BRC0356A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo prato, c/ manteiga"
+        },
+        {
+          "code": "BRC0362A",
+          "name": "Sanduíche, pão forma integral, c/ peito de peru defumado, queijo prato, c/ margarina"
+        },
+        {
+          "code": "BRC0388A",
+          "name": "Sanduíche, pão forma integral, c/ queijo minas, alface americana, cenoura crua, tomate, c/ maionese"
+        },
+        {
+          "code": "BRC0852A",
+          "name": "Sanduíche, pão forma integral, c/ queijo minas, alface americana, cenoura crua, tomate, c/ maionese"
+        },
+        {
+          "code": "BRC0390A",
+          "name": "Sanduíche, pão forma integral, c/ queijo minas, alface americana, tomate, peito de peru defumado, pepino, c/ maionese"
+        },
+        {
+          "code": "BRC0393A",
+          "name": "Sanduíche, pão forma integral, c/ queijo minas, alface americana, tomate, peito de peru defumado, pepino, c/ molho de iogurte"
+        },
+        {
+          "code": "BRC0755A",
+          "name": "Sanduíche, pão forma integral, c/ queijo minas, alface e tomate"
+        },
+        {
+          "code": "BRC0813A",
+          "name": "Sanduíche, pão forma integral, c/ queijo minas, c/ alface americana, cenoura crua, tomate, c/ molho de iogurte"
+        },
+        {
+          "code": "BRC0321A",
+          "name": "Sanduíche, pão forma integral, c/ queijo prato, c/ maionese"
+        },
+        {
+          "code": "BRC0340A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado e queijo muçarela"
+        },
+        {
+          "code": "BRC0352A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado e queijo prato"
+        },
+        {
+          "code": "BRC0329A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo minas, c/ manteiga"
+        },
+        {
+          "code": "BRC0336A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo minas, c/ margarina"
+        },
+        {
+          "code": "BRC0339A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo muçarela, c/ maionese"
+        },
+        {
+          "code": "BRC0341A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo muçarela, c/ manteiga"
+        },
+        {
+          "code": "BRC0348A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo muçarela, c/ margarina"
+        },
+        {
+          "code": "BRC0351A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo prato, c/ maionese"
+        },
+        {
+          "code": "BRC0353A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo prato, c/ manteiga"
+        },
+        {
+          "code": "BRC0360A",
+          "name": "Sanduíche, pão forma tradicional, c/ peito de peru defumado, queijo prato, c/ margarina"
+        },
+        {
+          "code": "BRC0756A",
+          "name": "Sanduíche, pão forma tradicional, c/ queijo minas, alface e tomate"
+        },
+        {
+          "code": "BRC0328A",
+          "name": "Sanduíche, pão forma tradicional*, c/ peito de peru defumado* e queijo minas*, Brasil"
+        },
+        {
+          "code": "BRC0327A",
+          "name": "Sanduíche, pão forma tradicional*, c/ peito de peru defumado*, queijo minas* e maionese, Brasil"
+        },
+        {
+          "code": "BRC0334A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado e queijo minas"
+        },
+        {
+          "code": "BRC0346A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado e queijo muçarela"
+        },
+        {
+          "code": "BRC0358A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado e queijo prato"
+        },
+        {
+          "code": "BRC0333A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo minas frescal, c/ maionese"
+        },
+        {
+          "code": "BRC0335A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo minas, c/ manteiga"
+        },
+        {
+          "code": "BRC0337A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo minas, c/ margarina"
+        },
+        {
+          "code": "BRC0347A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo muçarela e manteiga"
+        },
+        {
+          "code": "BRC0345A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo muçarela, c/ maionese"
+        },
+        {
+          "code": "BRC0349A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo muçarela, c/ margarina"
+        },
+        {
+          "code": "BRC0357A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo prato, c/ maionese"
+        },
+        {
+          "code": "BRC0359A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo prato, c/ manteiga"
+        },
+        {
+          "code": "BRC0361A",
+          "name": "Sanduíche, pão francês, c/ peito de peru defumado, queijo prato, c/ margarina"
+        },
+        {
+          "code": "BRC0754A",
+          "name": "Sanduíche, pão francês, c/ queijo minas, alface e tomate"
+        },
+        {
+          "code": "BRC0414A",
+          "name": "Sanduíche, pão francês, c/ queijo minas, c/ margarina"
+        },
+        {
+          "code": "BRC0316A",
+          "name": "Sanduíche, pão francês* (cacetinho, de sal média), c/ queijo minas* e margarina*, Brasil"
+        },
+        {
+          "code": "BRC0497A",
+          "name": "Sanduíche, pão francês* (cacetinho, de sal, média), c/ filé mignon grelhada (s/ óleo, c/ sal), queijo muçarela, tomate seco e rúcula, Brasil"
+        },
+        {
+          "code": "BRC0498A",
+          "name": "Sanduíche, pão francês* (cacetinho, de sal, média), c/ filé mignon grelhado (s/ óleo, c/ sal) e queijo muçarela, Brasil"
+        },
+        {
+          "code": "BRC0313A",
+          "name": "Sanduíche, pão francês* (cacetinho, de sal, média), c/ mortadela*, queijo prato*, rúcula e tomate, Brasil"
+        },
+        {
+          "code": "BRC0315A",
+          "name": "Sanduíche, pão francês* (cacetinho, de sal, média), c/ queijo minas* e manteiga, Brasil"
+        },
+        {
+          "code": "BRC0317A",
+          "name": "Sanduíche, pão francês* (cacetinho, de sal, média), c/ queijo minas*, Brasil"
+        },
+        {
+          "code": "BRC0320A",
+          "name": "Sanduíche, pão francês* (cacetinho, de sal, média), c/ queijo muçarela*, Brasil"
+        },
+        {
+          "code": "BRC0757A",
+          "name": "Sanduíche, pão sírio, c/ queijo minas, alface e tomate"
+        },
+        {
+          "code": "BRC0275A",
+          "name": "Sanduíche, queijo quente, pão branco tradicional*, c/ queijo muçarela* e manteiga*, Brasil"
+        },
+        {
+          "code": "BRC0281A",
+          "name": "Sanduíche, queijo quente, pão branco tradicional*, c/ queijo prato e margarina*, Brasil"
+        },
+        {
+          "code": "BRC0284A",
+          "name": "Sanduíche, queijo quente, pão branco tradicional*, c/ queijo prato* e manteiga*, Brasil"
+        },
+        {
+          "code": "BRC0276A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo muçarela* e maionese, Brasil"
+        },
+        {
+          "code": "BRC0278A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo muçarela* e manteiga*, Brasil"
+        },
+        {
+          "code": "BRC0274A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo muçarela* e margarina*, Brasil"
+        },
+        {
+          "code": "BRC0277A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo muçarela*, Brasil"
+        },
+        {
+          "code": "BRC0287A",
+          "name": "Sanduíche, queijo quente, pão forma integral*, c/ queijo prato e manteiga*, Brasil"
+        },
+        {
+          "code": "BRC0272A",
+          "name": "Sanduíche, queijo quente, pão forma tradicional*, c/ queijo muçarela* e margarina*, Brasil"
+        },
+        {
+          "code": "BRC0279A",
+          "name": "Sanduíche, queijo quente, pão francês* (cacetinho, de sal, média), c/ queijo muçarela* e maionese, Brasil"
+        },
+        {
+          "code": "BRC0280A",
+          "name": "Sanduíche, queijo quente, pão francês* (cacetinho, de sal, média), c/ queijo muçarela* e manteiga*, Brasil"
+        },
+        {
+          "code": "BRC0273A",
+          "name": "Sanduíche, queijo quente, pão francês* (cacetinho, de sal, média), c/ queijo muçarela* e margarina*, Brasil"
+        },
+        {
+          "code": "BRC0282A",
+          "name": "Sanduíche, queijo quente, pão francês* (cacetinho, de sal, média), c/ queijo prato e margarina, Brasil"
+        },
+        {
+          "code": "BRC0290A",
+          "name": "Sanduíche, queijo quente, pão francês* (cacetinho, de sal, média), c/ queijo prato* e manteiga*, Brasil"
+        },
+        {
+          "code": "BRC0009M",
+          "name": "Sanduíche, Whopper, c/ queijo, Burguer King (dado importado)"
+        }
+      ]
+    },
+    {
+      "id": "commons-32732692",
+      "label": "carne bovina · cozido",
+      "sourceTitle": "Hashed Beef & Rice, Renga-Tei, Ginza (6639260429).jpg",
+      "file": "commons-32732692.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Hashed_Beef_%26_Rice%2C_Renga-Tei%2C_Ginza_%286639260429%29.jpg/960px-Hashed_Beef_%26_Rice%2C_Renga-Tei%2C_Ginza_%286639260429%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=32732692",
+      "author": "Naotake Murayama from San Francisco, CA, USA",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0307F",
+          "name": "Carne, boi, acém, s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0517F",
+          "name": "Carne, boi, acém, s/ gordura, cozida, c/ pequi, pimentão, c/ óleo, cebola e alho, c/ noz moscada, c/ pimenta do reino, s/ sal"
+        },
+        {
+          "code": "BRC0026F",
+          "name": "Carne, boi, acém, s/ gordura, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0890F",
+          "name": "Carne, boi, bucho, cozida, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0891F",
+          "name": "Carne, boi, bucho, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0889F",
+          "name": "Carne, boi, bucho, cozida, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0027F",
+          "name": "Carne, boi, bucho, cozido, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0371F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0369F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, cozida, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0370F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0648F",
+          "name": "Carne, boi, coxão mole, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0641F",
+          "name": "Carne, boi, coxão mole, s/ gordura, cozida, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0730F",
+          "name": "Carne, boi, de primeira (alcatra, contrafilé, coxão mole, filé mignon, lagarto, patinho), refogada (c/ óleo de soja, cebola e alho), c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0735F",
+          "name": "Carne, boi, de segunda (músculo, paleta), cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0389F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0390F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0388F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0386F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0387F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0385F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0383F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0384F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0037F",
+          "name": "Carne, boi, flanco, s/ gordura, cozida, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0393F",
+          "name": "Carne, boi, fraldinha, c/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0394F",
+          "name": "Carne, boi, fraldinha, c/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0391F",
+          "name": "Carne, boi, fraldinha, c/ gordura, cozida, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0392F",
+          "name": "Carne, boi, fraldinha, c/ gordura, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0800F",
+          "name": "Carne, boi, fraldinha, c/ gordura, cozida, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0038F",
+          "name": "Carne, boi, fraldinha, c/ gordura, cozida, s/ sal, brasil"
+        },
+        {
+          "code": "BRC0397F",
+          "name": "Carne, boi, lagarto, cozida, c/ cenoura e ervilha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0398F",
+          "name": "Carne, boi, lagarto, cozida, c/ cenoura e ervilha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0631F",
+          "name": "Carne, boi, lagarto, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0630F",
+          "name": "Carne, boi, lagarto, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0395F",
+          "name": "Carne, boi, lagarto, cozida, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0396F",
+          "name": "Carne, boi, lagarto, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0625F",
+          "name": "Carne, boi, lagarto, cozida, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0039F",
+          "name": "Carne, boi, lagarto, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0629F",
+          "name": "Carne, boi, lagarto, refogada (c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0628F",
+          "name": "Carne, boi, lagarto, refogada (c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0855F",
+          "name": "Carne, boi, miolo, cozida, s/ óleo, c/sal"
+        },
+        {
+          "code": "BRC0854F",
+          "name": "Carne, boi, miolo, cozida, s/óleo, s/ sal"
+        },
+        {
+          "code": "BRC0427F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ batata doce e cenoura, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0428F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ batata doce e cenoura, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0425F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0426F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0429F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ brócolis e cenoura, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0430F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ brócolis e cenoura, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0423F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ cenoura e ervilha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0424F",
+          "name": "Carne, boi, músculo, s/ gordura, cozida, c/ cenoura e ervilha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0669F",
+          "name": "Carne, boi, paleta, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0668F",
+          "name": "Carne, boi, paleta, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0432F",
+          "name": "Carne, boi, paleta, s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0431F",
+          "name": "Carne, boi, paleta, s/ gordura, cozida, refogada (c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0044F",
+          "name": "Carne, boi, paleta, s/ gordura, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0832F",
+          "name": "Carne, boi, pulmão, cozido, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0565F",
+          "name": "Carne, boi, pulmão, cozido, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0260F",
+          "name": "Carne, boi, quarto dianteiro, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0258F",
+          "name": "Carne, boi, quarto dianteiro, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0259F",
+          "name": "Carne, boi, quarto dianteiro, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0257F",
+          "name": "Carne, boi, quarto dianteiro, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0255F",
+          "name": "Carne, boi, quarto dianteiro, s/ gordura, cozida, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0256F",
+          "name": "Carne, boi, quarto dianteiro, s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0266F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0264F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0265F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, cozida, c/ batata e vegetais - cenoura, chuchu, vagem, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0263F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0261F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, cozida, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0262F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0019F",
+          "name": "Carne, boi, quarto traseiro, s/ gordura, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0838F",
+          "name": "Carne, boi, rabo, cozido, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0837F",
+          "name": "Carne, boi, rabo, cozido, s/ óleo, s/ sal"
+        }
+      ]
+    },
+    {
+      "id": "commons-105921995",
+      "label": "macarrao · apresentacao geral",
+      "sourceTitle": "A plate of red sauce pasta.jpg",
+      "file": "commons-105921995.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/A_plate_of_red_sauce_pasta.jpg/960px-A_plate_of_red_sauce_pasta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=105921995",
+      "author": "Rocky Masum This work was made by Masum-al-Hasan Rocky and released under the license(s) stated below. Please feel free to use it for any purpose as long as you credit Masum-al-Hasan Rocky as author and follow the terms of the chosen license. If you use this work outside of the Wikimedia projects, I",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0238A",
+          "name": "Macarrão, c/ molho bolonhesa, c/ sal"
+        },
+        {
+          "code": "BRC0891A",
+          "name": "Macarrão, c/ molho bolonhesa, c/ sal"
+        },
+        {
+          "code": "BRC0192A",
+          "name": "Macarrão, c/ molho bolonhesa, s/ sal"
+        },
+        {
+          "code": "BRC0885A",
+          "name": "Macarrão, carbonara, c/ sal"
+        },
+        {
+          "code": "BRC0905A",
+          "name": "Macarrão, carbonara, c/ sal"
+        },
+        {
+          "code": "BRC0903A",
+          "name": "Macarrão, carbonara, s/ sal"
+        },
+        {
+          "code": "BRC0907A",
+          "name": "Macarrão, carbonara, s/ sal"
+        },
+        {
+          "code": "BRC1102A",
+          "name": "Macarrão, trigo integral, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ manteiga, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC1103A",
+          "name": "Macarrão, trigo integral, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ manteiga, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC1098A",
+          "name": "Macarrão, trigo integral, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ óleo de soja e alho, c/ sal"
+        },
+        {
+          "code": "BRC1099A",
+          "name": "Macarrão, trigo integral, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ óleo e alho, s/ sal"
+        },
+        {
+          "code": "BRC0598A",
+          "name": "Macarrão, trigo integral, c/ vegetais, c/ sal"
+        },
+        {
+          "code": "BRC0599A",
+          "name": "Macarrão, trigo integral, c/ vegetais, s/ sal"
+        },
+        {
+          "code": "BRC1037A",
+          "name": "Macarrão, trigo, c/ atum fresco, salsa, c/ azeite de oliva, s/ sal"
+        },
+        {
+          "code": "BRC1100A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ manteiga, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC1101A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ manteiga, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC1096A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ óleo de soja e alho, c/ sal"
+        },
+        {
+          "code": "BRC1143A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ óleo de soja e alho, c/ sal"
+        },
+        {
+          "code": "BRC1144A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ óleo de soja e alho, s/ sal"
+        },
+        {
+          "code": "BRC1097A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, salsa, pimenta-do-reino, c/ óleo e alho, s/ sal"
+        },
+        {
+          "code": "BRC1038A",
+          "name": "Macarrão, trigo, c/ feijão preto, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC1039A",
+          "name": "Macarrão, trigo, c/ feijão preto, c/ óleo, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0604A",
+          "name": "Macarrão, trigo, c/ frango e cogumelos, c/ sal"
+        },
+        {
+          "code": "BRC0605A",
+          "name": "Macarrão, trigo, c/ frango e cogumelos, s/ sal"
+        },
+        {
+          "code": "BRC0853A",
+          "name": "Macarrão, trigo, c/ linguiça calabresa, salsa, cebolinha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0854A",
+          "name": "Macarrão, trigo, c/ linguiça calabresa, salsa, cebolinha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0965A",
+          "name": "Macarrão, trigo, c/ molho aurora, c/ sal"
+        },
+        {
+          "code": "BRC0966A",
+          "name": "Macarrão, trigo, c/ molho aurora, s/ sal"
+        },
+        {
+          "code": "BRC0609A",
+          "name": "Macarrão, trigo, c/ molho de tomate (tomate, c/ óleo, cebola e alho) e frutos do mar (camarão, lula e mexilhão), c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0608A",
+          "name": "Macarrão, trigo, c/ molho de tomate (tomate, c/ óleo, cebola e alho) e frutos do mar (camarão, lula e mexilhão), queijo parmesão, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0613A",
+          "name": "Macarrão, trigo, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ peito de frango, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0612A",
+          "name": "Macarrão, trigo, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ peito de frango, queijo parmesão, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0214A",
+          "name": "Macarrão, trigo, c/ ovos, c/ alho e óleo, c/ sal"
+        },
+        {
+          "code": "BRC0216A",
+          "name": "Macarrão, trigo, c/ ovos, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0215A",
+          "name": "Macarrão, trigo, c/ ovos, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0218A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0217A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0855A",
+          "name": "Macarrão, trigo, c/ salsicha, salsa, cebolinha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0856A",
+          "name": "Macarrão, trigo, c/ salsicha, salsa, cebolinha, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC1042A",
+          "name": "Macarrão, trigo, c/ sardinha fresca, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC1043A",
+          "name": "Macarrão, trigo, c/ sardinha fresca, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0597A",
+          "name": "Macarrão, trigo, c/ vegetais, s/ sal"
+        },
+        {
+          "code": "BRC0239A",
+          "name": "Macarrão, trigo, integral, à bolonhesa, c/ sal"
+        },
+        {
+          "code": "BRC0231A",
+          "name": "Macarrão, trigo, integral, ao alho e óleo, c/ sal"
+        },
+        {
+          "code": "BRC0230A",
+          "name": "Macarrão, trigo, integral, c/ alho e óleo, s/ sal"
+        },
+        {
+          "code": "BRC1168A",
+          "name": "Macarrão, trigo, integral, c/ espinafre e molho branco vegano, c/ sal"
+        },
+        {
+          "code": "BRC0606A",
+          "name": "Macarrão, trigo, integral, c/ frango e cogumelos, c/ sal"
+        },
+        {
+          "code": "BRC0607A",
+          "name": "Macarrão, trigo, integral, c/ frango e cogumelos, s/ sal"
+        },
+        {
+          "code": "BRC0233A",
+          "name": "Macarrão, trigo, integral, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0232A",
+          "name": "Macarrão, trigo, integral, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0611A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho) e frutos do mar (camarão, lula e mexilhão), c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0610A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho) e frutos do mar (camarão, lula e mexilhão), queijo parmesão, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0615A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ peito de frango, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0614A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ peito de frango, queijo parmesão, c/ óleo, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0235A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0234A",
+          "name": "Macarrão, trigo, integral, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        }
+      ]
+    },
+    {
+      "id": "commons-153679463",
+      "label": "sopa de vegetais · sopa",
+      "sourceTitle": "Vegetable soup 6.jpg",
+      "file": "commons-153679463.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Vegetable_soup_6.jpg/960px-Vegetable_soup_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=153679463",
+      "author": "Gannu03",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0886A",
+          "name": "Sopa instantânea, c/ macarrão"
+        },
+        {
+          "code": "BRC0961F",
+          "name": "Sopa paulista, c/ sal"
+        },
+        {
+          "code": "BRC0962F",
+          "name": "Sopa paulista, s/ sal"
+        },
+        {
+          "code": "BRC0268B",
+          "name": "Sopa, abóbora, cabotian (japonesa), c/ sal"
+        },
+        {
+          "code": "BRC0267B",
+          "name": "Sopa, abóbora, cabotian (japonesa), s/ sal"
+        },
+        {
+          "code": "BRC0743B",
+          "name": "Sopa, batata baroa (mandioquinha, batata salsa), c/ sal"
+        },
+        {
+          "code": "BRC0744B",
+          "name": "Sopa, Batata baroa (mandioquinha, batata salsa), s/ sal"
+        },
+        {
+          "code": "BRC0143B",
+          "name": "Sopa, batata inglesa, c/ sal"
+        },
+        {
+          "code": "BRC0142B",
+          "name": "Sopa, batata inglesa, s/ sal"
+        },
+        {
+          "code": "BRC0248E",
+          "name": "Sopa, camarão, c/ sal"
+        },
+        {
+          "code": "BRC0249E",
+          "name": "Sopa, camarão, s/ sal"
+        },
+        {
+          "code": "BRC0068R",
+          "name": "Sopa, canjão (galinha, c/ arroz e legumes), desidratada, Brasil"
+        },
+        {
+          "code": "BRC0070R",
+          "name": "Sopa, cebola, desidratada, Brasil"
+        },
+        {
+          "code": "BRC0833A",
+          "name": "Sopa, creme de cebola, desidratada (preparada conforme a embalagem)"
+        },
+        {
+          "code": "BRC0071R",
+          "name": "Sopa, creme de cebola, desidratada, Brasil"
+        },
+        {
+          "code": "BRC0073R",
+          "name": "Sopa, creme de galinha, desidratada, Brasil"
+        },
+        {
+          "code": "BRC0067R",
+          "name": "Sopa, desidratada (média de diferentes sabores), Brasil"
+        },
+        {
+          "code": "BRC0665A",
+          "name": "Sopa, fubá, c/ couve, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0074R",
+          "name": "Sopa, galinha, c/ macarrão e legumes, desidratada, Brasil"
+        },
+        {
+          "code": "BRC0947B",
+          "name": "Sopa, inhame, c/ linguiça calabresa, c/ sal"
+        },
+        {
+          "code": "BRC0945B",
+          "name": "Sopa, inhame, c/ sal"
+        },
+        {
+          "code": "BRC0946B",
+          "name": "Sopa, inhame, s/ sal"
+        },
+        {
+          "code": "BRC0272B",
+          "name": "Sopa, legumes, c/ sal"
+        },
+        {
+          "code": "BRC0271B",
+          "name": "Sopa, legumes, s/ sal"
+        },
+        {
+          "code": "BRC1054A",
+          "name": "Sopa, macarrão, c/ vegetais, c/ sal"
+        },
+        {
+          "code": "BRC1056A",
+          "name": "Sopa, macarrão, c/ vegetais, c/ sal"
+        },
+        {
+          "code": "BRC1055A",
+          "name": "Sopa, macarrão, c/ vegetais, s/ sal"
+        },
+        {
+          "code": "BRC1057A",
+          "name": "Sopa, macarrão, c/ vegetais, s/ sal"
+        },
+        {
+          "code": "BRC0740B",
+          "name": "Sopa, mandioca (aipim, macaxeira), c/ sal"
+        },
+        {
+          "code": "BRC0741B",
+          "name": "Sopa, mandioca (aipim, macaxeira), s/ sal"
+        },
+        {
+          "code": "BRC1030B",
+          "name": "Sopa, milho verde, c/ croutons, c/ sal"
+        },
+        {
+          "code": "BRC0666A",
+          "name": "Sopa, milho, fubá, c/ couve, c/ linguiça calabresa, c/ sal"
+        },
+        {
+          "code": "BRC0668A",
+          "name": "Sopa, milho, fubá, c/ couve, c/ linguiça calabresa, s/ sal"
+        },
+        {
+          "code": "BRC0667A",
+          "name": "Sopa, milho, fubá, c/ couve, s/ sal"
+        },
+        {
+          "code": "BRC0663A",
+          "name": "Sopa, milho, fubá, c/ sal"
+        },
+        {
+          "code": "BRC0664A",
+          "name": "Sopa, milho, fubá, s/ sal"
+        },
+        {
+          "code": "BRC1017B",
+          "name": "Sopa, palmito, c/ sal"
+        },
+        {
+          "code": "BRC1018B",
+          "name": "Sopa, palmito, s/ sal"
+        },
+        {
+          "code": "BRC0251E",
+          "name": "Sopa, pescados e frutos do mar (Sopa Leão Veloso), c/ sal"
+        },
+        {
+          "code": "BRC0252E",
+          "name": "Sopa, pescados e frutos do mar (Sopa Leão Veloso), s/ sal"
+        },
+        {
+          "code": "BRC0258B",
+          "name": "Sopa, repolho, branco, c/ sal"
+        },
+        {
+          "code": "BRC0257B",
+          "name": "Sopa, repolho, branco, s/ sal"
+        },
+        {
+          "code": "BRC0734B",
+          "name": "Sopa, vegetais, c/ sal"
+        },
+        {
+          "code": "BRC0735B",
+          "name": "Sopa, vegetais, s/ sal"
+        },
+        {
+          "code": "BRC0246E",
+          "name": "Sopa/creme, camarão, c/ sal"
+        },
+        {
+          "code": "BRC0247E",
+          "name": "Sopa/creme, camarão, s/ sal"
+        },
+        {
+          "code": "BRC0817B",
+          "name": "Sopa/creme, cenoura, c/ molho branco (molho bechamel), c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0818B",
+          "name": "Sopa/creme, cenoura, s/ sal"
+        },
+        {
+          "code": "BRC0749B",
+          "name": "Sopa/creme, espinafre, c/ sal"
+        },
+        {
+          "code": "BRC0750B",
+          "name": "Sopa/creme, espinafre, s/ sal"
+        },
+        {
+          "code": "BRC0746B",
+          "name": "Sopa/creme, tomate, c/ sal"
+        },
+        {
+          "code": "BRC0747B",
+          "name": "Sopa/creme, tomate, s/ sal"
+        },
+        {
+          "code": "BRC1222B",
+          "name": "Sopa/creme, Vickhssoise, batata, alho-poró e creme de leite, c/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-2245522",
+      "label": "carne bovina · frito",
+      "sourceTitle": "Beefchowfoon.jpg",
+      "file": "commons-2245522.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Beefchowfoon.jpg/960px-Beefchowfoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=2245522",
+      "author": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0654F",
+          "name": "Carne, boi, acém, s/ gordura, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0653F",
+          "name": "Carne, boi, acém, s/ gordura, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0652F",
+          "name": "Carne, boi, acém, s/ gordura, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0651F",
+          "name": "Carne, boi, acém, s/ gordura, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0610F",
+          "name": "Carne, boi, alcatra, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0609F",
+          "name": "Carne, boi, alcatra, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0608F",
+          "name": "Carne, boi, alcatra, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0607F",
+          "name": "Carne, boi, alcatra, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0660F",
+          "name": "Carne, boi, charque (carne seca, carne de sol, jaba), dessalgada, frita (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0302F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ manteiga, c/ sal"
+        },
+        {
+          "code": "BRC0303F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ manteiga, s/ sal"
+        },
+        {
+          "code": "BRC0299F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0298F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal"
+        },
+        {
+          "code": "BRC0300F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal"
+        },
+        {
+          "code": "BRC0301F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal"
+        },
+        {
+          "code": "BRC0296F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ óleo e cebola, c/ sal"
+        },
+        {
+          "code": "BRC0295F",
+          "name": "Carne, boi, contra-filé, grelhado/frito, c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0619F",
+          "name": "Carne, boi, contrafilé, s/ gordura, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0618F",
+          "name": "Carne, boi, contrafilé, s/ gordura, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0924F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, frita (c/ óleo de soja), c/ cebola, c/ sal"
+        },
+        {
+          "code": "BRC0925F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, frita (c/ óleo de soja), c/ cebola, s/ sal"
+        },
+        {
+          "code": "BRC0930F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, frita (c/ óleo de soja), c/ milho verde, c/ sal"
+        },
+        {
+          "code": "BRC0931F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, frita (c/ óleo de soja), c/ milho verde, s/ sal"
+        },
+        {
+          "code": "BRC0926F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, frita (c/ óleo de soja), c/ queijo muçarela, c/ sal"
+        },
+        {
+          "code": "BRC0927F",
+          "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, frita (c/ óleo de soja), c/ queijo muçarela, s/ sal"
+        },
+        {
+          "code": "BRC0645F",
+          "name": "Carne, boi, coxão mole, s/ gordura, à milanesa (ovo e farinha de trigo), frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0644F",
+          "name": "Carne, boi, coxão mole, s/ gordura, à milanesa (ovo e farinha de trigo), frita (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0643F",
+          "name": "Carne, boi, coxão mole, s/ gordura, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0642F",
+          "name": "Carne, boi, coxão mole, s/ gordura, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0808F",
+          "name": "Carne, boi, cupim, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0728F",
+          "name": "Carne, boi, de primeira (alcatra, contrafilé, coxão mole, filé mignon, lagarto, patinho), frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0729F",
+          "name": "Carne, boi, de primeira (alcatra, contrafilé, coxão mole, filé mignon, patinho), à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0599F",
+          "name": "Carne, boi, filé mignon, s/ gordura, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0598F",
+          "name": "Carne, boi, filé mignon, s/ gordura, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0597F",
+          "name": "Carne, boi, filé mignon, s/ gordura, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0596F",
+          "name": "Carne, boi, filé mignon, s/ gordura, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0804F",
+          "name": "Carne, boi, fraldinha, c/ gordura, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0803F",
+          "name": "Carne, boi, fraldinha, c/ gordura, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0627F",
+          "name": "Carne, boi, lagarto, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0626F",
+          "name": "Carne, boi, lagarto, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0818F",
+          "name": "Carne, boi, maminha, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0817F",
+          "name": "Carne, boi, maminha, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0665F",
+          "name": "Carne, boi, paleta, s/ gordura, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0664F",
+          "name": "Carne, boi, paleta, s/ gordura, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0635F",
+          "name": "Carne, boi, patinho, s/ gordura, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0634F",
+          "name": "Carne, boi, patinho, s/ gordura, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0633F",
+          "name": "Carne, boi, patinho, s/ gordura, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0656F",
+          "name": "Carne, boi, seca, dessalgada, frita (c/ óleo de soja), s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-200688190",
+      "label": "café · apresentacao geral",
+      "sourceTitle": "Instant coffee with milk powder, 3-in-1 coffee drink, Ai Petri Plateau, Crimea.jpg",
+      "file": "commons-200688190.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Instant_coffee_with_milk_powder%2C_3-in-1_coffee_drink%2C_Ai_Petri_Plateau%2C_Crimea.jpg/960px-Instant_coffee_with_milk_powder%2C_3-in-1_coffee_drink%2C_Ai_Petri_Plateau%2C_Crimea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=200688190",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0089H",
+          "name": "Bebida, café - infusão 10% - intenso, c/ leite desnatado (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0090H",
+          "name": "Bebida, café - infusão 10% - intenso, c/ leite desnatado (meio a meio), c/ açúcar"
+        },
+        {
+          "code": "BRC0163H",
+          "name": "Bebida, café - infusão 10%, c/ substituto do leite - bebida vegetal à base de amênoia (meio a meio), c/ açúcar"
+        },
+        {
+          "code": "BRC0162H",
+          "name": "Bebida, café - infusão 10%, c/ substituto do leite - bebida vegetal à base de amêndoa (meio a meio), s/ açúcar"
+        },
+        {
+          "code": "BRC0164H",
+          "name": "Bebida, café - infusão 10%, c/ substituto do leite - bebida vegetal à base de arroz (meio a meio), s/ açúcar"
+        },
+        {
+          "code": "BRC0080H",
+          "name": "Bebida, café - infusão 6% - suave, c/ leite (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0079H",
+          "name": "Bebida, café - infusão 6% - suave, c/ leite (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0083H",
+          "name": "Bebida, café - infusão 6% - suave, c/ leite desnatado (meio a meio), s/ açúcar"
+        },
+        {
+          "code": "BRC0086H",
+          "name": "Bebida, café - infusão 6% - suave, c/ leite desnatado (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0081H",
+          "name": "Bebida, café - infusão 8% - média, c/ leite (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0082H",
+          "name": "Bebida, café - infusão 8% - média, c/ leite (meio a meio), c/ açúcar"
+        },
+        {
+          "code": "BRC0085H",
+          "name": "Bebida, café - infusão 8% - média, c/ leite desnatado (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0084H",
+          "name": "Bebida, café - infusão 8% - média, c/ leite desnatado (meio a meio), c/ açúcar"
+        },
+        {
+          "code": "BRC0092H",
+          "name": "Bebida, café descafeinado - infusão 10% - intenso, c/ leite (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0091H",
+          "name": "Bebida, café descafeinado - infusão 10% - intenso, c/ leite (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0093H",
+          "name": "Bebida, café descafeinado - infusão 10% - intenso, c/ leite desnatado (meio a meio),"
+        },
+        {
+          "code": "BRC0094H",
+          "name": "Bebida, café descafeinado - infusão 10% - intenso, c/ leite desnatado (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0096H",
+          "name": "Bebida, café descafeinado - infusão 6% - suave, c/ leite (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0095H",
+          "name": "Bebida, café descafeinado - infusão 6% - suave, c/ leite (meio a meio), s/ açúcar"
+        },
+        {
+          "code": "BRC0098H",
+          "name": "Bebida, café descafeinado - infusão 6% - suave, c/ leite desnatado (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0097H",
+          "name": "Bebida, café descafeinado - infusão 6% - suave, c/ leite desnatado (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0100H",
+          "name": "Bebida, café descafeinado - infusão 8% - médio, c/ leite (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0099H",
+          "name": "Bebida, café descafeinado - infusão 8% - médio, c/ leite (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0102H",
+          "name": "Bebida, café descafeinado - infusão 8% - médio, c/ leite desnatado (meio a meio), \"média\", c/ açúcar"
+        },
+        {
+          "code": "BRC0101H",
+          "name": "Bebida, café descafeinado - infusão 8% - médio, c/ leite desnatado (meio a meio), \"média\", s/ açúcar"
+        },
+        {
+          "code": "BRC0043H",
+          "name": "Bebida, café, c/ leite (meio a meio), c/ açúcar"
+        },
+        {
+          "code": "BRC0044H",
+          "name": "Bebida, café, c/ leite (meio a meio), s/ açúcar"
+        },
+        {
+          "code": "BRC0070H",
+          "name": "Bebida, café, descafeinado, infusão 10 %, s/ açúcar (dado importado)"
+        },
+        {
+          "code": "BRC0073H",
+          "name": "Bebida, café, descafeinado, infusão 6%, c/ açúcar"
+        },
+        {
+          "code": "BRC0072H",
+          "name": "Bebida, café, descafeinado, infusão 6%, s/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0104H",
+          "name": "Bebida, café, descafeinado, infusão 8% - médio, c/ açúcar"
+        },
+        {
+          "code": "BRC0103H",
+          "name": "Bebida, café, descafeinado, infusão 8% - médio, s/ açúcar"
+        },
+        {
+          "code": "BRC0071H",
+          "name": "Bebida, café, descafeinado, infusão, c/ açúcar"
+        },
+        {
+          "code": "BRC0059H",
+          "name": "Bebida, café, descafeinado, infusão, s/ açúcar"
+        },
+        {
+          "code": "BRC0173H",
+          "name": "Bebida, café, espresso, s/ açúcar (dado importado)"
+        },
+        {
+          "code": "BRC0042H",
+          "name": "Bebida, café, infusão 10%, c/ açúcar"
+        },
+        {
+          "code": "BRC0007H",
+          "name": "Bebida, café, infusão 10%, s/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0061H",
+          "name": "Bebida, café, infusão 6% - suave, c/ açúcar"
+        },
+        {
+          "code": "BRC0060H",
+          "name": "Bebida, café, infusão 6% - suave, s/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0063H",
+          "name": "Bebida, café, infusão 8% - médio, c/ açúcar"
+        },
+        {
+          "code": "BRC0062H",
+          "name": "Bebida, café, infusão 8% - médio, s/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0044L",
+          "name": "Café, descafeinado, torrado, moído (dado importado)"
+        }
+      ]
+    },
+    {
+      "id": "commons-163410810",
+      "label": "carne de frango · cozido",
+      "sourceTitle": "Cooked chickens.jpg",
+      "file": "commons-163410810.jpg",
+      "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/9/96/Cooked_chickens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceURL": "https://commons.wikimedia.org/?curid=163410810",
+      "author": "Halima Waziri",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0740F",
+          "name": "Carne, frango, asa, c/ pele, cozida (líquido do cozimento excluído), s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0739F",
+          "name": "Carne, frango, asa, c/ pele, cozida (líquido do cozimento excluído), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0750F",
+          "name": "Carne, frango, asa, c/ pele, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0749F",
+          "name": "Carne, frango, asa, c/ pele, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0748F",
+          "name": "Carne, frango, asa, c/ pele, refogada (c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0747F",
+          "name": "Carne, frango, asa, c/ pele, refogada (c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0104F",
+          "name": "Carne, frango, caipira, inteiro, c/ pele, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0533F",
+          "name": "Carne, frango, caipira, inteiro, c/ pele, cozida, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0537F",
+          "name": "Carne, frango, caipira, inteiro, c/ pele, cozida, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0532F",
+          "name": "Carne, frango, caipira, inteiro, c/ pele, cozida, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0536F",
+          "name": "Carne, frango, caipira, inteiro, c/ pele, cozida, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0722F",
+          "name": "Carne, frango, caipira, inteiro, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0721F",
+          "name": "Carne, frango, caipira, inteiro, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0713F",
+          "name": "Carne, frango, caipira, inteiro, cozida, s/ óleo, c/ sal (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0712F",
+          "name": "Carne, frango, caipira, inteiro, cozida, s/ óleo, s/ sal (média de amostras c/ e s/ pele), Brasil"
+        },
+        {
+          "code": "BRC0876F",
+          "name": "Carne, frango, caipira, inteiro, s/ pele, cozida, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0105F",
+          "name": "Carne, frango, caipira, inteiro, s/ pele, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0535F",
+          "name": "Carne, frango, caipira, inteiro, s/ pele, cozida, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0539F",
+          "name": "Carne, frango, caipira, inteiro, s/ pele, cozida, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0534F",
+          "name": "Carne, frango, caipira, inteiro, s/ pele, cozida, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0538F",
+          "name": "Carne, frango, caipira, inteiro, s/ pele, cozida, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0843F",
+          "name": "Carne, frango, coxa, s/ pele, cozida, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0109F",
+          "name": "Carne, frango, coxa, s/ pele, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0111F",
+          "name": "Carne, frango, inteiro, cozida/30 min, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0720F",
+          "name": "Carne, frango, inteiro, refogada (c/ óleo, cebola e alho), c/ sal (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0719F",
+          "name": "Carne, frango, inteiro, refogada (c/ óleo, cebola e alho), s/ sal (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0840F",
+          "name": "Carne, frango, moela, cozida, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0249F",
+          "name": "Carne, frango, moela, cozida, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0908F",
+          "name": "Carne, frango, pé, cozido, c/ óleo de soja, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0909F",
+          "name": "Carne, frango, pé, cozido, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0907F",
+          "name": "Carne, frango, pé, cozido, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0906F",
+          "name": "Carne, galinha da angola, carne e pele, cozida, c/ óleo de soja, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC0905F",
+          "name": "Carne, galinha da angola, carne e pele, cozida, s/ óleo, c/ sal (dado importado)"
+        }
+      ]
+    },
+    {
+      "id": "commons-37983309",
+      "label": "peixe · cozido",
+      "sourceTitle": "Slow-Cooked Fillet of Gulf Coast Red Snapper (13042098745).jpg",
+      "file": "commons-37983309.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Slow-Cooked_Fillet_of_Gulf_Coast_Red_Snapper_%2813042098745%29.jpg/960px-Slow-Cooked_Fillet_of_Gulf_Coast_Red_Snapper_%2813042098745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=37983309",
+      "author": "Sarah_Ackerman from New York, USA",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0037E",
+          "name": "Peixe, água salgada, abadejo, filé, congelado, cozido, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0418E",
+          "name": "Peixe, água salgada, abadejo, filé, cozido, ao c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0128E",
+          "name": "Peixe, água salgada, abadejo, filé, cozido, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0420E",
+          "name": "Peixe, água salgada, cação, posta, cozido, ao c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0408E",
+          "name": "Peixe, água salgada, cação, posta, cozido, ao molho branco, s/ sal"
+        },
+        {
+          "code": "BRC0145E",
+          "name": "Peixe, água salgada, cação, posta, cozido, c/ molho vermelho (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0140E",
+          "name": "Peixe, água salgada, cação, posta, cozido, drenado, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0538E",
+          "name": "Peixe, água salgada, cação, posta, cozido, drenado, s/ óleo, s/ sal, Brasil (média de diferentes espécies)"
+        },
+        {
+          "code": "BRC0421E",
+          "name": "Peixe, água salgada, corvina do mar, cozido, ao c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0409E",
+          "name": "Peixe, água salgada, corvina do mar, cozido, ao molho branco, s/ sal"
+        },
+        {
+          "code": "BRC0152E",
+          "name": "Peixe, água salgada, corvina do mar, cozido, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0147E",
+          "name": "Peixe, água salgada, corvina do mar, cozido, drenado, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0051E",
+          "name": "Peixe, água salgada, corvina, cozido, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0221E",
+          "name": "Peixe, água salgada, filé/posta, cozido, c/ molho branco (molho bechamel), c/ sal, Brasil (média de várias espécies)"
+        },
+        {
+          "code": "BRC0222E",
+          "name": "Peixe, água salgada, filé/posta, cozido, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal (média de várias espécies)"
+        },
+        {
+          "code": "BRC0429E",
+          "name": "Peixe, água salgada, filé/posta, cozido, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal (média de várias espécies)"
+        },
+        {
+          "code": "BRC0217E",
+          "name": "Peixe, água salgada, filé/posta, cozido, drenado, s/ óleo, c/ sal (média de várias espécies)"
+        },
+        {
+          "code": "BRC0216E",
+          "name": "Peixe, água salgada, filé/posta, cozido, drenado, s/ óleo, s/ sal, Brasil (média de várias espécies)"
+        },
+        {
+          "code": "BRC0424E",
+          "name": "Peixe, água salgada, pescadinha, cozido, ao c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0179E",
+          "name": "Peixe, água salgada, pescadinha, cozido, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0174E",
+          "name": "Peixe, água salgada, pescadinha, cozido, drenado, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0173E",
+          "name": "Peixe, água salgada, pescadinha, cozido, drenado, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0425E",
+          "name": "Peixe, água salgada, porquinho, cozido, ao c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal"
+        },
+        {
+          "code": "BRC0188E",
+          "name": "Peixe, água salgada, porquinho, cozido, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal"
+        },
+        {
+          "code": "BRC0183E",
+          "name": "Peixe, água salgada, porquinho, cozido, drenado, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0182E",
+          "name": "Peixe, água salgada, porquinho, cozido, drenado, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0079E",
+          "name": "Peixe, água salgada, tainha, filé, cozido/30 min, s/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-66322487",
+      "label": "peixe · frito",
+      "sourceTitle": "Fried Fish Fillet with Mayonnaise.jpg",
+      "file": "commons-66322487.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Fried_Fish_Fillet_with_Mayonnaise.jpg/960px-Fried_Fish_Fillet_with_Mayonnaise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=66322487",
+      "author": "Ceeseven",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0430E",
+          "name": "Peixe, água salgada, abadejo, filé, à milanesa (farinha de rosca e ovo), frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0125E",
+          "name": "Peixe, água salgada, abadejo, filé, à milanesa (ovo e farinha de rosca), frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0126E",
+          "name": "Peixe, água salgada, abadejo, filé, frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0442E",
+          "name": "Peixe, água salgada, abadejo, filé, frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0045E",
+          "name": "Peixe, água salgada, cação posta, frito, c/ farinha de trigo, s/ sal"
+        },
+        {
+          "code": "BRC0432E",
+          "name": "Peixe, água salgada, cação, à milanesa (farinha de rosca e ovo), frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0142E",
+          "name": "Peixe, água salgada, cação, à milanesa (ovo e farinha de rosca), frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0143E",
+          "name": "Peixe, água salgada, cação, frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0444E",
+          "name": "Peixe, água salgada, cação, frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0433E",
+          "name": "Peixe, água salgada, corvina do mar, à milanesa (farinha de rosca e ovo), frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0149E",
+          "name": "Peixe, água salgada, corvina do mar, à milanesa (ovo e farinha de trigo), frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0150E",
+          "name": "Peixe, água salgada, corvina do mar, frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0445E",
+          "name": "Peixe, água salgada, corvina do mar, frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0441E",
+          "name": "Peixe, água salgada, filé/posta, à milanesa (ovo e farinha de rosca), frito (c/ óleo de soja), s/ sal (média de várias espécies)"
+        },
+        {
+          "code": "BRC0219E",
+          "name": "Peixe, água salgada, filé/posta, à milanesa (ovo e farinha de rosca*), frito (c/ óleo de soja), c/ sal, Brasil (média de várias espécies)"
+        },
+        {
+          "code": "BRC0220E",
+          "name": "Peixe, água salgada, filé/posta, frito (c/ óleo de soja), c/ sal (média de várias espécies)"
+        },
+        {
+          "code": "BRC0462E",
+          "name": "Peixe, água salgada, filé/posta, frito (c/ óleo de soja), s/ sal (média de várias espécies)"
+        },
+        {
+          "code": "BRC0061E",
+          "name": "Peixe, água salgada, Manjuba, frita, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0060E",
+          "name": "Peixe, água salgada, Manjuba, frito, c/ farinha de trigo, s/ sal"
+        },
+        {
+          "code": "BRC0436E",
+          "name": "Peixe, água salgada, pescadinha, à milanesa (farinha de rosca e ovo), frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0176E",
+          "name": "Peixe, água salgada, pescadinha, à milanesa (ovo e farinha de risca), frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0177E",
+          "name": "Peixe, água salgada, pescadinha, frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0448E",
+          "name": "Peixe, água salgada, pescadinha, frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0437E",
+          "name": "Peixe, água salgada, porquinho, à milanesa (farinha de rosca e ovo), frito (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0185E",
+          "name": "Peixe, água salgada, porquinho, à milanesa (ovo e farinha de rosca), frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0186E",
+          "name": "Peixe, água salgada, porquinho, frito (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0449E",
+          "name": "Peixe, água salgada, porquinho, frito (c/ óleo de soja), s/ sal"
+        }
+      ]
+    },
+    {
+      "id": "commons-200688189",
+      "label": "café · po",
+      "sourceTitle": "Instant coffee with milk powder, 3-in-1 coffee drink, Ai Petri, Crimea.jpg",
+      "file": "commons-200688189.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Instant_coffee_with_milk_powder%2C_3-in-1_coffee_drink%2C_Ai_Petri%2C_Crimea.jpg/960px-Instant_coffee_with_milk_powder%2C_3-in-1_coffee_drink%2C_Ai_Petri%2C_Crimea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=200688189",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0159H",
+          "name": "Bebida, café, infusão 10%, s/ açúcar, c/ farinha de mandioca"
+        },
+        {
+          "code": "BRC0051L",
+          "name": "Bebida, café, solúvel, em pó (dado importado)"
+        },
+        {
+          "code": "BRC0292L",
+          "name": "Bebida, café, solúvel, em pó, descafeinado (dado importado)"
+        },
+        {
+          "code": "BRC0065H",
+          "name": "Bebida, capuccino (leite de vaca desnatado, café - infusão 10% e cacau em pó), s/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0067H",
+          "name": "Bebida, capuccino (leite desnatado, café - infusão 10% e cacau em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0066H",
+          "name": "Bebida, capuccino (leite desnatado, café - infusão 10% e chocolate em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0064H",
+          "name": "Bebida, capuccino (leite desnatado, café - infusão 10% e chocolate em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0108H",
+          "name": "Bebida, capuccino (leite desnatado, infusão café descafeinado e cacau em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0106H",
+          "name": "Bebida, capuccino (leite desnatado, infusão café descafeinado e cacau em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0107H",
+          "name": "Bebida, capuccino (leite desnatado, infusão café descafeinado e chocolate em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0105H",
+          "name": "Bebida, capuccino (leite desnatado, infusão café descafeinado e chocolate em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0077H",
+          "name": "Bebida, capuccino (leite integral, infusão café descafeinado e cacau em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0075H",
+          "name": "Bebida, capuccino (leite integral, infusão café descafeinado e cacau em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0076H",
+          "name": "Bebida, capuccino (leite integral, infusão café descafeinado e chocolate em pó), c/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0074H",
+          "name": "Bebida, capuccino (leite integral, infusão café descafeinado e chocolate em pó), s/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0047H",
+          "name": "Bebida, capuccino (leite, café e achocolatado em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0045H",
+          "name": "Bebida, capuccino (leite, café e achocolatado em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0111H",
+          "name": "Bebida, capuccino tradicional (leite de vaca integral, café - infusão 10% e canela em pó), c/ açúcar, Brasil"
+        },
+        {
+          "code": "BRC0087H",
+          "name": "Bebida, capuccino tradicional (leite desnatado, café - infusão 10% e canela em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0109H",
+          "name": "Bebida, capuccino tradicional (leite desnatado, café - infusão 10% e canela em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0113H",
+          "name": "Bebida, capuccino tradicional (leite desnatado, café descafeinado - infusão e canela em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0112H",
+          "name": "Bebida, capuccino tradicional (leite desnatado, café descafeinado - infusão e canela em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0110H",
+          "name": "Bebida, capuccino tradicional (leite integral, café - infusão 10% e canela em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0115H",
+          "name": "Bebida, capuccino tradicional (leite integral, café descafeinado - infusão e canela em pó), c/ açúcar"
+        },
+        {
+          "code": "BRC0114H",
+          "name": "Bebida, capuccino tradicional (leite integral, café descafeinado - infusão e canela em pó), s/ açúcar"
+        },
+        {
+          "code": "BRC0001L",
+          "name": "Café, torrado, em pó, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-56402689",
+      "label": "macarrao · po",
+      "sourceTitle": "Yellowcake (03010301).jpg",
+      "file": "commons-56402689.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Yellowcake_%2803010301%29.jpg/960px-Yellowcake_%2803010301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=56402689",
+      "author": "IAEA Imagebank",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC1218A",
+          "name": "Macarrão, c/ farinha de trigo refinada, c/ linguiça calabresa, c/ cebolinha e salsa (salsinha), s/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC1219A",
+          "name": "Macarrão, c/ farinha de trigo refinada, c/ vegetais (cenoura, abobrinha e ervilha), c/ molho branco (molho bechamel), c/ sal, Brasil"
+        },
+        {
+          "code": "BRC1237A",
+          "name": "Macarrão, farinha de trigo refinada e ovo, c/ peixe de água doce, refogado (c/ óleo de soja, cebola e alho), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0194A",
+          "name": "Macarrão, farinha de trigo refinada e ovo, cozido, drenado, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC1203A",
+          "name": "Macarrão, farinha de trigo refinada, c/ queijo*, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0596A",
+          "name": "Macarrão, farinha de trigo refinada, c/ vegetais, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0834A",
+          "name": "Macarrão, farinha de trigo refinada, cozido, drenado, s/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0701N",
+          "name": "Macarrão, farinha de trigo refinada, intantâneo, cozido, drenado, light (com redução de lipídeos) (preparado conforme a embalagem) (dado importado)"
+        },
+        {
+          "code": "BRC0421A",
+          "name": "Macarrão, farinha de trigo refinada* e ovo, c/ peixe de água doce, refogado (c/ óleo de soja, cebola e alho), c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0960A",
+          "name": "Macarrão, farinha de trigo refinada*, c/ atum em conserva**, salsa (salsinha), c/ azeite de oliva, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC1036A",
+          "name": "Macarrão, farinha de trigo refinada*, c/ atum fresco, salsa (salsinha), c/ azeite de oliva, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC1094A",
+          "name": "Macarrão, trigo integral, c/ carne bovina músculo, gratinado, c/ molho branco (manteiga, farinha de trigo e leite) e queijo parmesão, salsa, pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC1095A",
+          "name": "Macarrão, trigo integral, c/ carne bovina músculo, gratinado, c/ molho branco (manteiga, farinha de trigo e leite) e queijo parmesão, salsa, pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC1092A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, gratinado, c/ molho branco (manteiga, farinha de trigo e leite) e queijo parmesão, salsa, pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC1093A",
+          "name": "Macarrão, trigo, c/ carne bovina músculo, gratinado, c/ molho branco (manteiga, farinha de trigo e leite), salsa, pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0220A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho branco (leite, manteiga e farinha de trigo), c/ sal"
+        },
+        {
+          "code": "BRC0219A",
+          "name": "Macarrão, trigo, c/ ovos, c/ molho branco (leite, manteiga e farinha de trigo), s/ sal"
+        },
+        {
+          "code": "BRC0601A",
+          "name": "Macarrão, trigo, c/ presunto, ervilha, c/ molho branco (farinha de trigo, manteiga e leite) (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0600A",
+          "name": "Macarrão, trigo, c/ presunto, ervilha, queijo parmesão, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0237A",
+          "name": "Macarrão, trigo, integral, c/ molho branco (leite, manteiga e farinha de trigo), c/ sal"
+        },
+        {
+          "code": "BRC0236A",
+          "name": "Macarrão, trigo, integral, c/ molho branco (leite, manteiga e farinha de trigo), s/ sal"
+        },
+        {
+          "code": "BRC0603A",
+          "name": "Macarrão, trigo, integral, c/ presunto, ervilha, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        },
+        {
+          "code": "BRC0602A",
+          "name": "Macarrão, trigo, integral, c/ presunto, ervilha, queijo parmesão, c/ molho branco (farinha de trigo, manteiga e leite), c/ sal"
+        }
+      ]
+    },
+    {
+      "id": "commons-183778819",
+      "label": "peixe · apresentacao geral",
+      "sourceTitle": "Pan-fried white fish fillet with vegetables.jpg",
+      "file": "commons-183778819.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pan-fried_white_fish_fillet_with_vegetables.jpg/960px-Pan-fried_white_fish_fillet_with_vegetables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=183778819",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0242E",
+          "name": "Peixe à parmegiana"
+        },
+        {
+          "code": "BRC0124E",
+          "name": "Peixe, água salgada, abadejo, filé, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0394E",
+          "name": "Peixe, água salgada, abadejo, filé, ensopado (c/ cebola, tomate e pimentão), c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0084E",
+          "name": "Peixe, água salgada, anchova, filé, defumado, Brasil"
+        },
+        {
+          "code": "BRC0041E",
+          "name": "Peixe, água salgada, anchova, filé, fresco (dado importado)"
+        },
+        {
+          "code": "BRC0141E",
+          "name": "Peixe, água salgada, cação, posta, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0396E",
+          "name": "Peixe, água salgada, cação, posta, ensopado (c/ cebola, tomate e pimentão), c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0048E",
+          "name": "Peixe, água salgada, cavalinha, escabeche (molho com vinagre, óleo e temperos), s/ sal"
+        },
+        {
+          "code": "BRC0148E",
+          "name": "Peixe, água salgada, corvina do mar, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0397E",
+          "name": "Peixe, água salgada, corvina do mar, ensopado (c/ cebola, tomate e pimentão), c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0218E",
+          "name": "Peixe, água salgada, filé/posta, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal, Brasil (média de várias espécies)"
+        },
+        {
+          "code": "BRC0405E",
+          "name": "Peixe, água salgada, filé/posta, ensopado (c/ cebola, tomate e pimentão), c/ óleo, s/ sal (média de várias espécies)"
+        },
+        {
+          "code": "BRC0175E",
+          "name": "Peixe, água salgada, pescadinha, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0400E",
+          "name": "Peixe, água salgada, pescadinha, ensopado (c/ cebola, tomate e pimentão), c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0184E",
+          "name": "Peixe, água salgada, porquinho, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0401E",
+          "name": "Peixe, água salgada, porquinho, ensopado (c/ cebola, tomate e pimentão), c/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC0082E",
+          "name": "Peixe, água salgada, surimi, fresco, Brasil"
+        },
+        {
+          "code": "BRC0081E",
+          "name": "Peixe, água salgada, tainha, filé, preparado em micro-ondas, s/ óleo, s/ sal, Brazil"
+        },
+        {
+          "code": "BRC0362E",
+          "name": "Peixe, sticks, congelado, preparado"
+        }
+      ]
+    },
+    {
+      "id": "commons-161433777",
+      "label": "carne de frango · cru",
+      "sourceTitle": "(202502) Raw marinated chicken 01.jpg",
+      "file": "commons-161433777.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%28202502%29_Raw_marinated_chicken_01.jpg/960px-%28202502%29_Raw_marinated_chicken_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=161433777",
+      "author": "Roy Zuo",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0251F",
+          "name": "Carne, frango, asa, c/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0711F",
+          "name": "Carne, frango, caipira, inteiro, crua, Brasil (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0124F",
+          "name": "Carne, frango, coxa e sobrecoxa, s/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0125F",
+          "name": "Carne, frango, coxa e sobrecoxa, s/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0121F",
+          "name": "Carne, frango, coxa, c/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0122F",
+          "name": "Carne, frango, coxa, c/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0123F",
+          "name": "Carne, frango, coxa, s/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0118F",
+          "name": "Carne, frango, crua, Brasil (média de diferentes cortes)"
+        },
+        {
+          "code": "BRC0473F",
+          "name": "Carne, frango, empanado, tipo nuggets, congelado, cru, Brasil"
+        },
+        {
+          "code": "BRC0099F",
+          "name": "Carne, frango, empanado, tipo steak, congelado, cru, Brasil"
+        },
+        {
+          "code": "BRC0129F",
+          "name": "Carne, frango, inteiro, c/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0130F",
+          "name": "Carne, frango, inteiro, s/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0131F",
+          "name": "Carne, frango, moela, crua, Brasil"
+        },
+        {
+          "code": "BRC1002F",
+          "name": "Carne, frango, pescoço, s/ osso, c/ pele, cru, Brasil"
+        },
+        {
+          "code": "BRC1003F",
+          "name": "Carne, frango, pescoço, s/ osso, s/ pele, cru, Brasil"
+        },
+        {
+          "code": "BRC0126F",
+          "name": "Carne, frango, sobrecoxa, c/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0127F",
+          "name": "Carne, frango, sobrecoxa, s/ pele, crua, Brasil"
+        },
+        {
+          "code": "BRC0568F",
+          "name": "Carne, galinha da angola, c/ pele, crua (dado importado)"
+        }
+      ]
+    },
+    {
+      "id": "commons-90554023",
+      "label": "pao · apresentacao geral",
+      "sourceTitle": "Home made sour dough bread.jpg",
+      "file": "commons-90554023.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/960px-Home_made_sour_dough_bread.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=90554023",
+      "author": "Tomascastelazo",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC1062A",
+          "name": "Pão, Alemão, caseiro"
+        },
+        {
+          "code": "BRC0927A",
+          "name": "Pão, arepa, c/ fubá e milho verde, c/ queijo muçarela"
+        },
+        {
+          "code": "BRC0925A",
+          "name": "Pão, Arepa, c/ fubá e milho verde, c/ queijo parmesão"
+        },
+        {
+          "code": "BRC0928A",
+          "name": "Pão, arepa, c/ fubá, c/ queijo muçarela"
+        },
+        {
+          "code": "BRC0926A",
+          "name": "Pão, arepa, c/ fubá, c/ queijo parmesão"
+        },
+        {
+          "code": "BRC0975A",
+          "name": "Pão, Australiano, artesanal, Brasil"
+        },
+        {
+          "code": "BRC0828A",
+          "name": "Pão, batata, c/ recheio de requeijão*, artesanal, Brasil"
+        },
+        {
+          "code": "BRC0978A",
+          "name": "Pão, bolo, de tapioca, caseiro"
+        },
+        {
+          "code": "BRC0977A",
+          "name": "Pão, c/ recheio de linguiça calabresa e queijo muçarela, caseiro"
+        },
+        {
+          "code": "BRC0733A",
+          "name": "Pão, italiano (dado importado)"
+        },
+        {
+          "code": "BRC1118A",
+          "name": "Pão, mandioca (aipim, macaxeira) e inhame, caseiro"
+        },
+        {
+          "code": "BRC1220A",
+          "name": "Pão, pita, artesanal, Brasil"
+        },
+        {
+          "code": "BRC0193A",
+          "name": "Pão, trigo, doce, c/ creme de confeiteiro"
+        },
+        {
+          "code": "BRC0080N",
+          "name": "Pão, trigo, doce, c/ creme diet"
+        },
+        {
+          "code": "BRC0149A",
+          "name": "Pão, trigo, integral"
+        },
+        {
+          "code": "BRC1089A",
+          "name": "Pão, trigo, integral, c/ chia, c/ macadâmia"
+        },
+        {
+          "code": "BRC1088A",
+          "name": "Pão, trigo, integral, c/ quinoa, c/ castanha do Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-52673296",
+      "label": "queijo · apresentacao geral",
+      "sourceTitle": "Belper Mürggel B, WikiCheese Lausanne.jpg",
+      "file": "commons-52673296.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/960px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=52673296",
+      "author": "Yann Forget",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0266T",
+          "name": "Queijo vegetal, c/ bebida à base de castanha de caju, c/ sal"
+        },
+        {
+          "code": "BRC0267T",
+          "name": "Queijo vegetal, c/ castanha de caju, castanha do Brasil e amêndoas, c/ sal"
+        },
+        {
+          "code": "BRC0258C",
+          "name": "Queijo vegetal, c/ leite de coco, c/ sal"
+        },
+        {
+          "code": "BRC0049G",
+          "name": "Queijo, fundido, Brasil"
+        },
+        {
+          "code": "BRC0155G",
+          "name": "Queijo, leite de ovelha e cabra, feta (dado importado)"
+        },
+        {
+          "code": "BRC0062G",
+          "name": "Queijo, pasteurizado (média de diferentes amostras), Brasil"
+        },
+        {
+          "code": "BRC0063G",
+          "name": "Queijo, pasteurizado, Brasil"
+        },
+        {
+          "code": "BRC0095N",
+          "name": "Queijo, pasteurizado, teor reduzido de lipídeos (dado importado)"
+        },
+        {
+          "code": "BRC0050G",
+          "name": "Queijo, petit suisse, sabor morango, Brasil"
+        },
+        {
+          "code": "BRC0057G",
+          "name": "Queijo, provolone (dado importado)"
+        },
+        {
+          "code": "BRC0065G",
+          "name": "Queijo, requeijão do norte (queijo de manteiga), Brasil"
+        },
+        {
+          "code": "BRC0067G",
+          "name": "Queijo, requeijão, Brasil"
+        },
+        {
+          "code": "BRC0068G",
+          "name": "Queijo, requeijão, Brasil"
+        },
+        {
+          "code": "BRC0066G",
+          "name": "Queijo, requeijão, Brasil (média de diferentes amostras)"
+        },
+        {
+          "code": "BRC0040N",
+          "name": "Queijo, requeijão, light, Brasil"
+        },
+        {
+          "code": "BRC0041N",
+          "name": "Queijo, requeijão, zero % gordura, Brasil"
+        },
+        {
+          "code": "BRC0071G",
+          "name": "Queijo, tilsit"
+        }
+      ]
+    },
+    {
+      "id": "commons-58501041",
+      "label": "carne de frango · frito",
+      "sourceTitle": "Chicken-Fried Chicken (34399882906).jpg",
+      "file": "commons-58501041.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chicken-Fried_Chicken_%2834399882906%29.jpg/960px-Chicken-Fried_Chicken_%2834399882906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=58501041",
+      "author": "HarshLight from San Jose, CA, USA",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0998F",
+          "name": "Carne, frango, à passarinho, frito (c/ óleo de soja), c/ suco de limão, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0999F",
+          "name": "Carne, frango, à passarinho, frito (c/ óleo de soja), c/ suco de limão, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0746F",
+          "name": "Carne, frango, asa, c/ pele, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0745F",
+          "name": "Carne, frango, asa, c/ pele, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), s/ sal"
+        },
+        {
+          "code": "BRC0744F",
+          "name": "Carne, frango, asa, c/ pele, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0743F",
+          "name": "Carne, frango, asa, c/ pele, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0474F",
+          "name": "Carne, frango, empanado, tipo nuggets, congelado, frito (c/ óleo de soja), Brasil"
+        },
+        {
+          "code": "BRC0718F",
+          "name": "Carne, frango, inteiro, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), c/ sal (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0717F",
+          "name": "Carne, frango, inteiro, à milanesa (ovo e farinha de rosca), frita (c/ óleo de soja), s/ sal (média de amostras c/ e s/ pele)"
+        },
+        {
+          "code": "BRC0716F",
+          "name": "Carne, frango, inteiro, s/ pele, frita (c/ óleo de soja), c/ sal"
+        },
+        {
+          "code": "BRC0715F",
+          "name": "Carne, frango, inteiro, s/ pele, frita (c/ óleo de soja), s/ sal, Brasil"
+        },
+        {
+          "code": "BRC1028F",
+          "name": "Carne, frango, miúdo, moela, a milanesa, c/ sal"
+        },
+        {
+          "code": "BRC1026F",
+          "name": "Carne, frango, miúdo, moela, a milanesa, s/ sal"
+        },
+        {
+          "code": "BRC1022F",
+          "name": "Carne, frango, miúdos, à milanesa, c/ sal"
+        },
+        {
+          "code": "BRC1021F",
+          "name": "Carne, frango, miúdos, à milanesa, s/ sal"
+        },
+        {
+          "code": "BRC1094F",
+          "name": "Carne, frango, pescoço, s/ osso, s/ pele, frito (c/ óleo de soja), c/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-6048866",
+      "label": "carne de frango · apresentacao geral",
+      "sourceTitle": "Chicken February 2009-1.jpg",
+      "file": "commons-6048866.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chicken_February_2009-1.jpg/960px-Chicken_February_2009-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=6048866",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0552F",
+          "name": "Carne, frango, inteiro, ensopada, c/ pequi, pimentão, tomate, salsa, noz moscada, c/ óleo, cebola e alho, c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0553F",
+          "name": "Carne, frango, inteiro, ensopada, c/ pequi, pimentão, tomate, salsa, noz moscada, c/ óleo, cebola e alho, c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0547F",
+          "name": "Carne, frango, inteiro, ensopado, c/ batata, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0546F",
+          "name": "Carne, frango, inteiro, ensopado, c/ molho de tomate (molho ao sugo), batata, salsa (salsinha), c/ óleo de soja, cebola e alho, c/ pimenta-do-reino, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0548F",
+          "name": "Carne, frango, inteiro, ensopado, c/ quiabo, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0550F",
+          "name": "Carne, frango, inteiro, ensopado, c/ quiabo, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0544F",
+          "name": "Carne, frango, inteiro, ensopado, c/ tomate, pimentão, batata, salsa, c/ óleo, cebola e alho, c/pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0545F",
+          "name": "Carne, frango, inteiro, ensopado, c/ tomate, pimentão, batata, salsa, c/ óleo, cebola e alho, c/pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0549F",
+          "name": "Carne, frango, inteiro, ensopado, c/ tomate, pimentão, quiabo, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0551F",
+          "name": "Carne, frango, inteiro, ensopado, c/ tomate, pimentão, quiabo, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0542F",
+          "name": "Carne, frango, inteiro, ensopado, c/ tomate, pimentão, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, c/ sal"
+        },
+        {
+          "code": "BRC0543F",
+          "name": "Carne, frango, inteiro, ensopado, c/ tomate, pimentão, salsa, c/ óleo, cebola e alho, c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0540F",
+          "name": "Carne, frango, inteiro, ensopado, salsa (salsinha), c/ molho de tomate (molho ao sugo), c/ pimenta-do-reino, c/ óleo de soja, cebola e alho, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0541F",
+          "name": "Carne, frango, inteiro, ensopado, salsa, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ pimenta-do-reino, s/ sal"
+        },
+        {
+          "code": "BRC0098F",
+          "name": "Carne, frango, preparada, s/ sal, Brasil (média de diferentes preparos)"
+        }
+      ]
+    },
+    {
+      "id": "commons-26996329",
+      "label": "carne de frango · assado",
+      "sourceTitle": "Terang Bulan roasted chicken.JPG",
+      "file": "commons-26996329.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Terang_Bulan_roasted_chicken.JPG/960px-Terang_Bulan_roasted_chicken.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=26996329",
+      "author": "SpartacksCompatriot",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0742F",
+          "name": "Carne, frango, asa, c/ pele, assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0741F",
+          "name": "Carne, frango, asa, c/ pele, assada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0498F",
+          "name": "Carne, frango, assada, c/ tucupi, pimenta-de-cheiro, jambu, chicória (coentro bravo), cebola, alho, c/ sal"
+        },
+        {
+          "code": "BRC0842F",
+          "name": "Carne, frango, coxa, c/ pele, assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0108F",
+          "name": "Carne, frango, coxa, c/ pele, assada, s/ óleo, s/sal, Brasil"
+        },
+        {
+          "code": "BRC0475F",
+          "name": "Carne, frango, empanado, tipo nuggets, congelado, assado (s/ óleo), Brasil"
+        },
+        {
+          "code": "BRC0110F",
+          "name": "Carne, frango, inteiro, s/ pele, assada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0992F",
+          "name": "Carne, frango, sobrecoxa, c/ pele, assada, c/ óleo de soja, alho e pimenta do reino, c/ sal"
+        },
+        {
+          "code": "BRC0994F",
+          "name": "Carne, frango, sobrecoxa, c/ pele, assada, c/ óleo de soja, alho e pimenta do reino, s/ sal"
+        },
+        {
+          "code": "BRC0955F",
+          "name": "Carne, frango, sobrecoxa, c/ pele, assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0115F",
+          "name": "Carne, frango, sobrecoxa, c/ pele, assada, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0993F",
+          "name": "Carne, frango, sobrecoxa, s/ pele, assada, c/ óleo de soja, alho e pimenta do reino, c/ sal"
+        },
+        {
+          "code": "BRC0995F",
+          "name": "Carne, frango, sobrecoxa, s/ pele, assada, c/ óleo de soja, alho e pimenta do reino, s/ sal"
+        },
+        {
+          "code": "BRC0956F",
+          "name": "Carne, frango, sobrecoxa, s/ pele, assada, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0116F",
+          "name": "Carne, frango, sobrecoxa, s/ pele, assada, s/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-682876",
+      "label": "iogurte sem sabor especificado · apresentacao geral",
+      "sourceTitle": "Joghurt.jpg",
+      "file": "commons-682876.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/960px-Joghurt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=682876",
+      "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0073N",
+          "name": "Iogurte, frutas, dietético (dado importado)"
+        },
+        {
+          "code": "BRC0134G",
+          "name": "Iogurte, grego, integral, c/ frutas (dado importado)"
+        },
+        {
+          "code": "BRC0133G",
+          "name": "Iogurte, grego, integral, natural (dado importado)"
+        },
+        {
+          "code": "BRC0011G",
+          "name": "Iogurte, integral (média de diferentes sabores), Brasil"
+        },
+        {
+          "code": "BRC0012G",
+          "name": "Iogurte, integral, ameixa, Brasil"
+        },
+        {
+          "code": "BRC0019G",
+          "name": "Iogurte, integral, pêssego, Brasil"
+        },
+        {
+          "code": "BRC0016G",
+          "name": "Iogurte, integral, salada de frutas, Brasil"
+        },
+        {
+          "code": "BRC0021G",
+          "name": "Iogurte, natural, Brasil"
+        },
+        {
+          "code": "BRC0020G",
+          "name": "Iogurte, natural, Brasil (média de diferentes amostras)"
+        },
+        {
+          "code": "BRC0110G",
+          "name": "Iogurte, natural, c/ aveia, flocos"
+        },
+        {
+          "code": "BRC0022G",
+          "name": "Iogurte, natural, desnatado, Brasil"
+        },
+        {
+          "code": "BRC0023G",
+          "name": "Iogurte, natural, desnatado, Brasil"
+        },
+        {
+          "code": "BRC0112G",
+          "name": "Iogurte, natural, desnatado, c/ aveia, flocos"
+        },
+        {
+          "code": "BRC0712N",
+          "name": "Iogurte, s/ lactose, desnatado, natural (dado importado)"
+        }
+      ]
+    },
+    {
+      "id": "commons-117919684",
+      "label": "feijão · cozido",
+      "sourceTitle": "Cooked Beans.jpg",
+      "file": "commons-117919684.jpg",
+      "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/5/54/Cooked_Beans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceURL": "https://commons.wikimedia.org/?curid=117919684",
+      "author": "Taoheedah",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0276B",
+          "name": "Feijão, broto, cozido, drenado, s/ óleo, c/ sal"
+        },
+        {
+          "code": "BRC0275B",
+          "name": "Feijão, broto, cozido, drenado, s/ óleo, s/ sal"
+        },
+        {
+          "code": "BRC1134B",
+          "name": "Feijão, broto, refogado, c/ óleo de soja, cebola e alho, c/ sal"
+        },
+        {
+          "code": "BRC1133B",
+          "name": "Feijão, broto, refogado, c/ óleo de soja, cebola e alho, s/ sal"
+        },
+        {
+          "code": "BRC0255T",
+          "name": "Feijão, carioca, cozido, drenado, s/ óleo, c/ sal, Brasil"
+        },
+        {
+          "code": "BRC0254T",
+          "name": "Feijão, carioca, cozido, drenado, s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0006T",
+          "name": "Feijão, jalo, cozido (50% grão e 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0010T",
+          "name": "Feijão, rajado, cozido (50% grão 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0014T",
+          "name": "Feijão, roxo, cozido (50% grão e 50% caldo), s/ óleo, s/ sal, Brasil"
+        },
+        {
+          "code": "BRC0029T",
+          "name": "Feijão, vermelho, cozido, s/ óleo, s/ sal, Brasil"
+        }
+      ]
+    },
+    {
+      "id": "commons-64544287",
+      "label": "milho · cru",
+      "sourceTitle": "Corn (raw).jpg",
+      "file": "commons-64544287.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Corn_%28raw%29.jpg/960px-Corn_%28raw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=64544287",
+      "author": "JVRKPRASAD",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0124A",
+          "name": "Milho, amido, cru (maisena), Brasil"
+        },
+        {
+          "code": "BRC0793A",
+          "name": "Milho, creme, pó, cru, Brasil"
+        },
+        {
+          "code": "BRC0408A",
+          "name": "Milho, farinha, amarela, crua, fortificada com ácido fólico e ferro, Brasil"
+        },
+        {
+          "code": "BRC0128A",
+          "name": "Milho, farinha, crua (média de diferentes marcas/granulação), Brasil"
+        },
+        {
+          "code": "BRC0005A",
+          "name": "Milho, pipoca, grão, cru, Brasil (média diferentes amostras)"
+        },
+        {
+          "code": "BRC0206A",
+          "name": "Milho, pipoca, p/ micro-ondas, crua, Brasil (média de diferentes sabores)"
+        },
+        {
+          "code": "BRC0133A",
+          "name": "Milho, pipoca, p/ micro-ondas, bacon, cru, Brasil"
+        },
+        {
+          "code": "BRC0031N",
+          "name": "Milho, pipoca, p/ micro-ondas, cru, light, Brasil"
+        },
+        {
+          "code": "BRC0054N",
+          "name": "Milho, pipoca, p/ micro-ondas, light, cru, Brasil"
+        },
+        {
+          "code": "BRC0134A",
+          "name": "Milho, pipoca, p/ micro-ondas, manteiga, cru, Brasil"
+        },
+        {
+          "code": "BRC0135A",
+          "name": "Milho, pipoca, p/ micro-ondas, natural, cru, Brasil"
+        },
+        {
+          "code": "BRC0136A",
+          "name": "Milho, pipoca, p/ micro-ondas, queijo, cru, Brasil"
+        },
+        {
+          "code": "BRC0006A",
+          "name": "Milho, verde, grão, cru, Brasil (média de diferentes amostras)"
+        }
+      ]
+    },
+    {
+      "id": "commons-21962258",
+      "label": "ovo · cru",
+      "sourceTitle": "Chicken Egg without Eggshell 5859.jpg",
+      "file": "commons-21962258.jpg",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Chicken_Egg_without_Eggshell_5859.jpg/960px-Chicken_Egg_without_Eggshell_5859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceURL": "https://commons.wikimedia.org/?curid=21962258",
+      "author": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Versão JPEG disponibilizada pela fonte, sem edição local. A interface preserva a proporção dentro do quadro.",
+      "kind": "category",
+      "foods": [
+        {
+          "code": "BRC0001J",
+          "name": "Ovo, codorna, clara, crua, Brasil"
+        },
+        {
+          "code": "BRC0002J",
+          "name": "Ovo, codorna, gema, crua, Brasil"
+        },
+        {
+          "code": "BRC0003J",
+          "name": "Ovo, codorna, inteiro, cru, Brasil"
+        },
+        {
+          "code": "BRC0012J",
+          "name": "Ovo, galinha, branco, inteiro, cru, Brasil"
+        },
+        {
+          "code": "BRC0005J",
+          "name": "Ovo, galinha, clara, crua, Brasil"
+        },
+        {
+          "code": "BRC0008J",
+          "name": "Ovo, galinha, gema, crua, Brasil (média de várias amostras)"
+        },
+        {
+          "code": "BRC0011J",
+          "name": "Ovo, galinha, inteiro, cru, Brasil (média de várias amostras)"
+        },
+        {
+          "code": "BRC0016J",
+          "name": "Ovo, galinha, orgânico, inteiro, cru, Brasil"
+        },
+        {
+          "code": "BRC0017J",
+          "name": "Ovo, galinha, semi-orgânico, inteiro, cru, Brasil"
+        },
+        {
+          "code": "BRC0013J",
+          "name": "Ovo, galinha, vermelho, inteiro, cru, Brasil"
+        },
+        {
+          "code": "BRC0018J",
+          "name": "Ovo, pata, clara, crua, Brasil"
+        },
+        {
+          "code": "BRC0019J",
+          "name": "Ovo, pata, gema, crua, Brasil"
+        },
+        {
+          "code": "BRC0020J",
+          "name": "Ovo, pata, inteiro, cru, Brasil"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "totalFoods": 5828,
+    "foodsWithPhoto": 1127,
+    "foodsWithoutPhoto": 4701,
+    "approvedGroups": 24
+  }
+}

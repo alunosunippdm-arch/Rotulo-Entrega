@@ -1,0 +1,914 @@
+{
+  "source": "TBCA",
+  "scope": "Composição de Alimentos em Medidas Caseiras; não inclui automaticamente as demais bases TBCA",
+  "collectedAt": "2026-11-14T23:21:30.172Z",
+  "rawSHA256": "20250f39563405be39689f0b66035fe8cee996122643de497ee706b9a4e9d1c5",
+  "discovered": 5877,
+  "parsed": 5828,
+  "pending": [
+    {
+      "code": "BRC0591A",
+      "name": "Canelone, c/ peito de frango refogado, c/ molho branco, caseiro, c/ sal",
+      "scientificName": "",
+      "group": "Cereais e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=doBIjJik99BlzmOwnKNn1Q%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "c41addb6887dbbade77d540d16d840e93c5d08c38aaed0b48d9a53fe1198c072",
+      "capturedAt": "2026-11-14T20:22:46.027Z",
+      "cacheFile": "cache/280ec5f82c0e9c648b2a808307f755bd8cafcac0fa630f0d02dca880fc3e0b1f.json"
+    },
+    {
+      "code": "BRC0336F",
+      "name": "Carne, boi, contra-filé de costela, grelhada, c/ molho branco (farinha de trigo, manteiga e leite), s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=RRq%2Ft3Dar067Qai6xcm6gg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "6a370baa51174286f8bed0d5518b53806a6fe0ba8a681473c2278066a8b9d995",
+      "capturedAt": "2026-11-14T20:31:24.303Z",
+      "cacheFile": "cache/f164d6b3a2343054d4bd9f0c9ae9435795c1e45d22e5f5aff24a290b808b70a0.json"
+    },
+    {
+      "code": "BRC0338F",
+      "name": "Carne, boi, contra-filé de costela, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=L%2BkXcPsBuaUxUH3HJEZxCQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "e7572b4fb81cabe2dc1e48c9d2179729bf819a347f9f91ece14180e2f6e6f2db",
+      "capturedAt": "2026-11-14T20:31:26.267Z",
+      "cacheFile": "cache/3c2530e1411a4cfa4b67f4514627e3c275e454a59ef42e2f93ef77fc8c304c66.json"
+    },
+    {
+      "code": "BRC0339F",
+      "name": "Carne, boi, contra-filé de costela, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=e3q%2F%2Bj4SIzhDmPKgyG%2BiBQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "f4f23fc1baa4573611d3042bba171cfed8affbc1d2e516b493598c91a84f9f32",
+      "capturedAt": "2026-11-14T20:31:28.265Z",
+      "cacheFile": "cache/92acf5348e41cd91c9a2b1c901f15cf2d484d05c35e89ef11d8a38a37a3ce97a.json"
+    },
+    {
+      "code": "BRC0334F",
+      "name": "Carne, boi, contra-filé de costela, grelhada, c/ óleo e cebola, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=Nh2QYWJCvAcx%2FfY02EWnjg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "ac83b540a678ffdd632f6b3659a6eff513df32d26b7c4f3f476aa166f1ff818e",
+      "capturedAt": "2026-11-14T20:31:30.259Z",
+      "cacheFile": "cache/7c1ec28049bbb69201aff5c9eceb8bdcf0958337f3f6f3690275d75ddee8b09c.json"
+    },
+    {
+      "code": "BRC0335F",
+      "name": "Carne, boi, contra-filé de costela, grelhada, c/ óleo e cebola, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=x2IDBJeis4xi8rT78j%2FzQQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "6434598445cd1b0e68b596d57a32399e540cfeda5fe6bf0b76224eeef530668b",
+      "capturedAt": "2026-11-14T20:31:32.342Z",
+      "cacheFile": "cache/6af78213657e6cdbdc27f575ace0348ee557e84b5d532048ae3065127fb8993e.json"
+    },
+    {
+      "code": "BRC0030F",
+      "name": "Carne, boi, contra-filé de costela, grelhada, s/ óleo, s/ sal, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=gP2Rwh3k4d0BQm5CO1JUkw%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "775537a1bddf309c469794268d3218ebd11d986ded33686992e2f42af48249d3",
+      "capturedAt": "2026-11-14T20:31:34.295Z",
+      "cacheFile": "cache/a1066f633653817fc797ecccf08a39464fc4ff09fe0cc76b42fead7cd47fc645.json"
+    },
+    {
+      "code": "BRC0292F",
+      "name": "Carne, boi, contra-filé, à milanesa (farinha de trigo, ovo e farinha de rosca, frita em imersão), c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=OhXflnr%2B8%2BwO7BJJ3QDAVA%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "b18a00d4c4f890336d1cf8197b0d2362f19e7384cbf42de4583222147cb77080",
+      "capturedAt": "2026-11-14T20:31:36.280Z",
+      "cacheFile": "cache/ea2389beb1acfcbec465bd63c2fe823d6180e994bb696e31463980c7272cfaf4.json"
+    },
+    {
+      "code": "BRC0022F",
+      "name": "Carne, boi, contra-filé, à milanesa (farinha de trigo, ovo e farinha de rosca), frita em imersão, s/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=F3NScW8OaroGAMP7JqzyIA%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "d313448d876108467a78f6727cdea5f9045120cb69ca45d41a07b75976b0e183",
+      "capturedAt": "2026-11-14T20:31:38.273Z",
+      "cacheFile": "cache/496d647feae51a9c08d380e7da22608571b0434e383c5a8041f890d6f2375aaa.json"
+    },
+    {
+      "code": "BRC0060F",
+      "name": "Carne, boi, contra-filé, c/ gordura, crua, Brasil (média de várias amostras)",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=WWbk2LpEvuHqlb%2BOPR8AZg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "b297442b455172902902d2b47ad6f2ff05cb8d3562c74f59cb94cd50e67cde78",
+      "capturedAt": "2026-11-14T20:31:40.274Z",
+      "cacheFile": "cache/1a44be4ca2ad267157367417035349bca85e60d5e8172b40ef089477d4db9c55.json"
+    },
+    {
+      "code": "BRC0059F",
+      "name": "Carne, boi, contra-filé, crua, Brasil (média de várias amostras c/ e s/ gordura)",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=ojjf1HVXvMpNB1Fi2g%2BXAw%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "eac32df4574dd1fd364e1860f8e072b096b38c20c74d7df3773ec2fcaf06034e",
+      "capturedAt": "2026-11-14T20:31:42.275Z",
+      "cacheFile": "cache/3e3c103013cb3f4824e46b7ddac0440829fcc4fde66b29c0df838b93b02765a3.json"
+    },
+    {
+      "code": "BRC0304F",
+      "name": "Carne, boi, contra-filé, grelhado/frito, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=ZU%2Ba5J4YLSXtwW97Z18NBw%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "4cd12744efa70f38f7f2b3aedca7d860a26c668524279280a1ecdd11bc046a22",
+      "capturedAt": "2026-11-14T20:36:47.290Z",
+      "cacheFile": "cache/671af5352a739591bc6e20b7f1c77d9fba05bec649fb08b9d1480dac13c9d618.json"
+    },
+    {
+      "code": "BRC0297F",
+      "name": "Carne, boi, contra-filé, grelhado/frito, c/ óleo e cebola, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=lD0LiaEoVRoBFYKUR1uwSg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "3ab025874293edf8af3a23865b37f4c7e3405c77840507c83fcc27988fae34ba",
+      "capturedAt": "2026-11-14T20:36:51.277Z",
+      "cacheFile": "cache/465ef1cf6a7c632e058413465cd9d2eeb7614356fd91487fecb4edfef0abb960.json"
+    },
+    {
+      "code": "BRC0294F",
+      "name": "Carne, boi, contra-filé, grelhado/frito, c/ óleo, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=b5%2FlcYiYVYZjQ3bPozJ3Mw%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "362d50f471b421d5a60624071e87e6d239a2dd5c72d5da8f9f578d7187f9b93b",
+      "capturedAt": "2026-11-14T20:36:53.303Z",
+      "cacheFile": "cache/90c809c7b54992b3c464d473c4d880c37ad3f715acc575e89828eb69ec5c4696.json"
+    },
+    {
+      "code": "BRC0349F",
+      "name": "Carne, boi, contra-filé, s/ gordura, grelhada, c/ manteiga, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=ftN6mX%2Fz7zRJAHNtTDOXoQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "3704ac9d785eaaf368055c26a028710e57aa2334ed4f341d3b9af102c5f8bd97",
+      "capturedAt": "2026-11-14T20:36:57.273Z",
+      "cacheFile": "cache/55fa1a90b8569325d5947085e38e5a2f1ba282d8919cf97367d0b6576e4585ad.json"
+    },
+    {
+      "code": "BRC0622F",
+      "name": "Carne, boi, contrafilé, s/ gordura, refogada (c/ óleo, cebola e alho), c/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=z3H%2BD%2BO6uCIDgC%2Fr2hAGww%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "e984f3a45e0f3bfb5e81452036e3a5bb187da38e3ddee5b36e726ea05c53cfe4",
+      "capturedAt": "2026-11-14T20:37:21.283Z",
+      "cacheFile": "cache/a8764b17ccdd9ca4efbb4e9eac97594b84dac9f4ee37b94003ded9b618010188.json"
+    },
+    {
+      "code": "BRC0621F",
+      "name": "Carne, boi, contrafilé, s/ gordura, refogada (c/ óleo, cebola e alho), s/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=jnvNKoYwqM67D7BR%2BITvWQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "c7d2cc6c14236321effa0384ebb20390a09b4dc6c18ddad464d6502a1eb8048a",
+      "capturedAt": "2026-11-14T20:37:23.300Z",
+      "cacheFile": "cache/2f7547b4e0fee622a9d3a2b3ae8d6efecedf9478a2dbd529d4c51b1df4edf12b.json"
+    },
+    {
+      "code": "BRC0578F",
+      "name": "Carne, boi, costela, assada, c/ batata e cebola, s/ óleo, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=BLzAHpG8xrZNFFO47eK35A%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "5fadd16365df0cb95cc7069a59a93bf92f92d325b7d72915c0f965ff7c00a9bb",
+      "capturedAt": "2026-11-14T20:37:25.289Z",
+      "cacheFile": "cache/facf4fefa89900aa86130de28af60e7efd412973b1d17dd7aae3020412bff594.json"
+    },
+    {
+      "code": "BRC0579F",
+      "name": "Carne, boi, costela, assada, c/ batata e cebola, s/ óleo, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=WBz%2FrWXHOgwYFA2B8%2FRF7Q%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "788de89d56efccf3f84a8418073d0ef9ffac3916e30242169648f5a038e6938f",
+      "capturedAt": "2026-11-14T20:37:27.290Z",
+      "cacheFile": "cache/94b34290d371f94debe271f6e313926fdee64f37c0e96b2c1b2b5eff2d886439.json"
+    },
+    {
+      "code": "BRC0580F",
+      "name": "Carne, boi, costela, assada, c/ cenoura, abobrinha e cebola, s/ óleo, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=eBprFGfTJdBO%2BoraK4DFFQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "88d80fb54288ba3645a9227b87ed7d904319607a720ea3d863fdad76c31245d5",
+      "capturedAt": "2026-11-14T20:37:29.301Z",
+      "cacheFile": "cache/9ac8d234432d1ebec68a03ab9492b57a9a3aef3ad611c1dd19826a2afb43a616.json"
+    },
+    {
+      "code": "BRC0581F",
+      "name": "Carne, boi, costela, assada, c/ cenoura, abobrinha e cebola, s/ óleo, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=Az4IaLM7q5ijRdUE3sAyog%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "c371f3480d109efcedb4d689347abf4f4a71f14afc0c0beecbb4a804a29584cf",
+      "capturedAt": "2026-11-14T20:37:31.280Z",
+      "cacheFile": "cache/5d9a584cc33aa15d27e5bd1e3e2d554af00e71c722cf9dd4faa8bffc445fe406.json"
+    },
+    {
+      "code": "BRC0032F",
+      "name": "Carne, boi, costela, assada, s/ óleo, s/ sal, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=wOh%2BUibEDrMZ9XY%2BEiFswg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "3d67187c63e86cfcfd6b0daac065fdd84c3a3966816562d9d69d57ae69c80bef",
+      "capturedAt": "2026-11-14T20:37:35.293Z",
+      "cacheFile": "cache/f3d5ec24e0c76cff146802a722480c493ba243520aebe713018d65c30070b143.json"
+    },
+    {
+      "code": "BRC0869F",
+      "name": "Carne, boi, costela, cozida, c/ óleo, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=il2yL1afkUV%2Ba7O8T0nEOQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "c4fca091f53bfabb2b4227194737f3ca0647940857278590e6f5a21030f336a9",
+      "capturedAt": "2026-11-14T20:37:43.303Z",
+      "cacheFile": "cache/93d37e0dea4697e62ee925d0d2d26dc01ed4230d6141156d9c14c2f043716ab1.json"
+    },
+    {
+      "code": "BRC0680F",
+      "name": "Carne, boi, costela, ensopada (c/ óleo, cebola e alho), c/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=SB9mPtqeeoQkU1BqkAwTGg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "08c311170f42caf301b4f6c4597f740ef487697731eec040d1a646848390762d",
+      "capturedAt": "2026-11-14T20:37:45.302Z",
+      "cacheFile": "cache/c8633af07df5c69d8e358bedebfafad66866560a438552d4c28e9cacd9997320.json"
+    },
+    {
+      "code": "BRC0679F",
+      "name": "Carne, boi, costela, ensopada (c/ óleo, cebola e alho), s/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=Q8PxALcsIYNE%2FRlhWcSeNg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "2a0b8e76bc4cf0fafca912a75906a4d69f2fedc52b75c68a39198cc95d9dcea5",
+      "capturedAt": "2026-11-14T20:37:47.298Z",
+      "cacheFile": "cache/2ffa833e23e53362828f16f30eb657f6c75097061e0624a8d57bb01b97c5855e.json"
+    },
+    {
+      "code": "BRC0063F",
+      "name": "Carne, boi, coxão duro (chã de fora), crua, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=%2BMFx9LMR5MGIHP4sEi3yGw%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "fc1b68f07308384be4b91d8ba8539865b8ad948f2f3ebdb8cff6d4e244290a20",
+      "capturedAt": "2026-11-14T20:37:49.297Z",
+      "cacheFile": "cache/828679eed683a3f75ebf819049b4d163fcbf8870418ccd7d6c79175c60bbef9c.json"
+    },
+    {
+      "code": "BRC0367F",
+      "name": "Carne, boi, coxão duro (chã de fora), s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=vbGsS1XeAN2yH0%2B87uIiPA%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "1e6f569f812e05f777b213b98fea2b3f0eefbeb4753ab55938bac4de74d1334a",
+      "capturedAt": "2026-11-14T20:37:51.302Z",
+      "cacheFile": "cache/7e4b4f7ae3d117b600f5820ec198eebeec1fe98fc54c662769c04c758fdc3c7b.json"
+    },
+    {
+      "code": "BRC0033F",
+      "name": "Carne, boi, coxão duro (chã de fora), s/ gordura, cozida, s/ óleo, s/ sal, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=0gTAX3duDAHF81H1eBc2Ew%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "84f9391ab4b3e3b5efb647d22c520de103f07d6a380d66204e88298df62084ae",
+      "capturedAt": "2026-11-14T20:37:53.295Z",
+      "cacheFile": "cache/4c0362c2f5232c6a73f9416b62bfdd4de18969948a94730ceeb1ca7aa9014340.json"
+    },
+    {
+      "code": "BRC0034F",
+      "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, cozida, s/ óleo, s/ sal, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=uUoZeA9cA0gGG0rxiZi7hg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "72358e061683f60240c45701dd3500069d71435a57e6454ee6f755c04ec293e8",
+      "capturedAt": "2026-11-14T20:38:01.308Z",
+      "cacheFile": "cache/d4d38d6da555e3576b4ddca32a8b1ac5ac16d452a6cd40f27de5478cbfc8ae81.json"
+    },
+    {
+      "code": "BRC0064F",
+      "name": "Carne, boi, coxão mole (polpa, chã de dentro), s/ gordura, crua, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=55MzaTOaQkfA1kM3HX26Yg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "831571752ad0afa7419cc2207526786f84f64f5d52b9b7464b2a0100b41e582b",
+      "capturedAt": "2026-11-14T20:38:03.319Z",
+      "cacheFile": "cache/e282bfa665e662250088711c990090110cdde0b3182d3d92c734f7a7c55eca62.json"
+    },
+    {
+      "code": "BRC0807F",
+      "name": "Carne, boi, cupim, frita (c/ óleo de soja), s/ sal, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=UP%2FqoYSNcMeuOcrkEYxKZA%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "d59545e933f8732421c89cd96267efca9fce097d772946100479d3abb7397b97",
+      "capturedAt": "2026-11-14T20:38:37.324Z",
+      "cacheFile": "cache/608c056f4f3f6f07766eb0c1769f67b1b3d508cbefe69ef9cdeee2c55af534fe.json"
+    },
+    {
+      "code": "BRC0731F",
+      "name": "Carne, boi, de primeira (alcatra, contrafilé, coxão mole, filé mignon, lagarto, patinho), cozida/grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=jdqu4OLA1cXNCVTow1ZMiw%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "912ccc59495ae390083f6f400c99072498eb8dfe0ea5e3750456c5be41fefe48",
+      "capturedAt": "2026-11-14T20:38:39.325Z",
+      "cacheFile": "cache/63a09182864a985916c211554b5d361acf406bb9e7acba9f43278f43415cf4df.json"
+    },
+    {
+      "code": "BRC0674F",
+      "name": "Carne, boi, músculo, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=0yQiXu8qmw%2FoMLwkrGubwQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "24228c1ad4f96f646f06ab193bef4e3940a249cd2ef148b0f797a23aea7b9b06",
+      "capturedAt": "2026-11-14T20:42:17.460Z",
+      "cacheFile": "cache/65337bad0f86a793130d83327b2b737eb21750ba300d571ba24fb215b0195318.json"
+    },
+    {
+      "code": "BRC0673F",
+      "name": "Carne, boi, músculo, s/ gordura, cozida, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=TvRfByQOLg5uCCvivpLwYg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "4b06cce3e73805c4f8a95e9cc7d722f8eb56dc81ad2de3bed21ec3698ca926ac",
+      "capturedAt": "2026-11-14T20:42:19.476Z",
+      "cacheFile": "cache/054356c488298cd751ccf7d97dd25aaee31b44f69f34dbe67518084d782b0bec.json"
+    },
+    {
+      "code": "BRC0421F",
+      "name": "Carne, boi, músculo, s/ gordura, cozida, c/ óleo, cebola e alho, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=rw%2Falknt3%2FW7LJF91AijLg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "175f77cb8cdfe1d65c51dde671fa199b5ec2afd51849b8da7e3d9ad2ce1c8bde",
+      "capturedAt": "2026-11-14T20:42:21.467Z",
+      "cacheFile": "cache/154eb1337f22b781660451126d8d1f49c987b5c60ee21887a61a2c85d49fd178.json"
+    },
+    {
+      "code": "BRC0422F",
+      "name": "Carne, boi, músculo, s/ gordura, cozida, c/ óleo, cebola e alho, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=GfLNJCniJbEUZFx0b6A8%2Bg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "ec3168865865093f9a7aa27e7a6ddf344cde1f17936a84cd63a01848bc79df61",
+      "capturedAt": "2026-11-14T20:42:23.467Z",
+      "cacheFile": "cache/7175e0eec95adb9250224f35c266e38f282d771c5eeb6d2ec87c728a30e89e1d.json"
+    },
+    {
+      "code": "BRC0073F",
+      "name": "Carne, boi, paleta, c/ gordura, crua, Brasil",
+      "scientificName": "Bos taurus",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=mYeSVXpienjUOF%2BkKBmXfg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "3f1548db9a8aaaf7ec3f3b2f8318047dcc2ba5c5ed2225c986ec948605fbb6bf",
+      "capturedAt": "2026-11-14T20:42:25.468Z",
+      "cacheFile": "cache/72678d9880d875cbfabc75c279c7abd84c46e86b5e8857604d7e00ff9fbb5ccc.json"
+    },
+    {
+      "code": "BRC0437F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ batata doce e cenoura, c/ óleo, cebola e alho, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=iKIfcuPx5UVrve4yG6Auyg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "f64f02337c34838794ec2767d3ebebacd33a9e22ab3ab511325a4e4a7faac809",
+      "capturedAt": "2026-11-14T20:42:27.476Z",
+      "cacheFile": "cache/3328e931c36bdd03387b02334ae796dd210fbf66cc0c36790fda526cf41783dc.json"
+    },
+    {
+      "code": "BRC0438F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ batata doce e cenoura, c/ óleo, cebola e alho, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=KZS33sLzlxa%2FxjsnfuTK8g%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "49c1ec0796ba0689399ed798dd04a9b4ab07a86e5669386062c0ec9127cd9360",
+      "capturedAt": "2026-11-14T20:42:29.483Z",
+      "cacheFile": "cache/583987fdc677eea9896496d751f63a48aa4cd2c4094f4635fee463d7f2f1fae4.json"
+    },
+    {
+      "code": "BRC0435F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=uplQPv%2FGYdl0rz2%2BVNtBDg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "1472c65fc1c17872e774bc22ca2c19384caba1f89c32de89692a7079e15da1d9",
+      "capturedAt": "2026-11-14T20:42:31.498Z",
+      "cacheFile": "cache/528294a02309bc4f158ea27d96285fc98596d3684fdd03d87ef09630b215d751.json"
+    },
+    {
+      "code": "BRC0436F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ batata e cenoura, c/ óleo, cebola e alho, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=onaKnVG63eFqlx5NT%2BzJ4A%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "94d94b97ea165b082b2c1a00f33e8f0069fcedb58b007a8f4804b718434bce46",
+      "capturedAt": "2026-11-14T20:42:33.490Z",
+      "cacheFile": "cache/0b6fe153aabeebb6bf0f8159f4e96d808972a259d7829931578e345af75a619b.json"
+    },
+    {
+      "code": "BRC0439F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ brócolis e cenoura, c/ óleo, cebola e alho, c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=dejFxzbyObnz94Jx7TASzA%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "4b5a7f6a17849e9cf81d7cb180ce386b89b924364b09d859caa8993d4641204b",
+      "capturedAt": "2026-11-14T20:42:35.475Z",
+      "cacheFile": "cache/17420f25bee40ac4689bbb3da371f96854f87e8888ac15d79d8141df56b9a0f1.json"
+    },
+    {
+      "code": "BRC0440F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ brócolis e cenoura, c/ óleo, cebola e alho, s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=hxIPUIMVKeK5jhb7IbYNUw%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "16c916929ef4aa6154c06b54ceb91ab1df14ab23b0591be8fb0fc551dc7a1ae0",
+      "capturedAt": "2026-11-14T20:42:37.487Z",
+      "cacheFile": "cache/071f548778c72106da0ac413d3a8f67e555c25d61ef3c87a24f7a9d75c849c12.json"
+    },
+    {
+      "code": "BRC0433F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ ervilha e cenoura, c/ molho de tomate (tomate, c/ óleo, cebola e alho), c/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=vYsgBAQY5P2vvk2k0vwgUQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "da7fb16a4d9ff96a25104eb2a76b56a091102b2c73b31f71098c3e89f2821f56",
+      "capturedAt": "2026-11-14T20:42:39.479Z",
+      "cacheFile": "cache/27e268362de2c06f172ed8aa8ce46cf90b0b99e669e527791f2101cf584bdf3b.json"
+    },
+    {
+      "code": "BRC0434F",
+      "name": "Carne, boi, paleta, s/ gordura, cozida, c/ ervilha e cenoura, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal",
+      "scientificName": "",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=wxgWFnOsZnL%2FX4pUpuIZUg%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "2b31b4f1039853f8e21ac283c13ae8b87ff2960598af9f3e644c2c097da4b80b",
+      "capturedAt": "2026-11-14T20:42:41.475Z",
+      "cacheFile": "cache/cb8974422e821c26cb5d4c892bd87675b2390ce4eb153fdbfa67078fa50e29b7.json"
+    },
+    {
+      "code": "BRC0702F",
+      "name": "Carne, porco, lombo, refogada (c/ óleo, cebola e alho), s/ sal",
+      "scientificName": "Sus ssp",
+      "group": "Carnes e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=KqzAc0b7FZCmQjdDqweA0Q%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "0f7cc045021e38eb90b600bf2c5aded72427951cff943dbcb445edd8479a3fc0",
+      "capturedAt": "2026-11-14T20:58:58.222Z",
+      "cacheFile": "cache/e7083d045293eb4be6496613694da2dfb7c32180bd77d99e4f8c70ca242696ec.json"
+    },
+    {
+      "code": "BRC0884A",
+      "name": "Macarrão, trigo, cozido, c/ ovo mexido, c/ toucinho defumado (bacon), c/ sal",
+      "scientificName": "",
+      "group": "Cereais e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=FvD8Evz4wRvYgfEVHaEdiQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "f6832dc7d0b5840906eff2f4e9c0750db522eb630424971284dbf5aa1e03a20c",
+      "capturedAt": "2026-11-14T21:38:42.831Z",
+      "cacheFile": "cache/3af7b520248361134456c019fdc79fe647aa0fdb3b98b47e8228fb0a8b90ccc5.json"
+    },
+    {
+      "code": "BRC0262C",
+      "name": "Snacks, banana chips, com gordura",
+      "scientificName": "Musa sp.",
+      "group": "Frutas e derivados",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=iCJJi%2BSbnlpr%2Bqt2kL%2FYIw%3D%3D",
+      "kind": "parse-error",
+      "error": "Ficha com menos de cinco componentes; conferir a estrutura.",
+      "sourceSHA256": "cc0f6006b620ec6d5cb6f00f5d56ca279c835f42e3e306dae1d17e74fc18be46",
+      "capturedAt": "2026-11-14T23:04:55.106Z",
+      "cacheFile": "cache/79493063edaef08a047b7e7ac8b67768094847ddc2f3b178900c860c0ee84cad.json"
+    },
+    {
+      "code": "BRC0100K",
+      "name": "Suspiro, merengue, caseiro",
+      "scientificName": "",
+      "group": "Açúcares e doces",
+      "brand": "",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=QZbGDwdynvjUmOYaGWpeIQ%3D%3D",
+      "kind": "empty-response",
+      "error": "A resposta contém a tabela esperada, mas nenhuma linha de nutrientes.",
+      "sourceSHA256": "93346b55708c934ce0f946a503ce30fc24f920f8b4cdbad00f283f3412b9aa88",
+      "capturedAt": "2026-11-14T23:14:35.694Z",
+      "cacheFile": "cache/c3abfb4b5f01e2a0285cb0c646c38deb89d875f11d46ed8f98a1220856893211.json"
+    }
+  ],
+  "qualityHolds": [
+    {
+      "code": "BRC0164H",
+      "name": "Bebida, café - infusão 10%, c/ substituto do leite - bebida vegetal à base de arroz (meio a meio), s/ açúcar",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=3LH%2B3YDPqRWIu5DNnRKnqQ%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados: 156 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0165H",
+      "name": "Bebida, café - infusão 10%, c/ substituto do leite - extrato de soja, natural (meio a meio), c/ açúcar",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=21Qjr3qLJVVSz2pC6hvzIQ%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados: 147 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0173H",
+      "name": "Bebida, café, espresso, s/ açúcar (dado importado)",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=5a%2Fbe8sMA9VymbPeQeeJVw%3D%3D",
+      "reasons": [
+        "Ácidos graxos trans excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC1122A",
+      "name": "Bebida, substituto do leite - bebida vegetal à base de arroz, c/ cacau em pó, s/ açúcar",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=JJGAqe5uKX78DS%2Bte%2B%2BZdg%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados: 281 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC1121A",
+      "name": "Bebida, substituto do leite - bebida vegetal à base de arroz, c/ chocolate em pó, c/ açúcar",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=tqzmfEa7N5WsfAdDtKrIhQ%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados: 262 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0082N",
+      "name": "Bolo, laranja, simples, diet, caseiro",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=rJtAdl1RHaFPm%2BW2o7mzRg%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0955B",
+      "name": "Broto de alfafa, c/ azeite de oliva, c/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=8Jz%2BoL3I7vL6CR2jQFVZ4w%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0954B",
+      "name": "Broto de alfafa, c/ óleo de soja, c/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=yOVmDjrhINjPbopfOZhoIg%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0964B",
+      "name": "Broto de alfafa, in natura",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=WHwca3lvseA5oZNQBSWM8g%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0953B",
+      "name": "Broto de alfafa, s/ óleo, c/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=fge77BoZqOhATSbVBLpRaw%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0408F",
+      "name": "Carne, boi, maminha, grelhada, c/ molho de mostarda (creme de leite, suco de limão e mostarda), s/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=Pcppskb7Nl8ZSAkZeJTc%2BA%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0819F",
+      "name": "Carne, boi, maminha, grelhada/assada, c/ molho de tomate (tomate, c/ óleo, cebola e alho), s/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=kVB8j4cigOhR5P%2Fo%2BKXB5w%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0816F",
+      "name": "Carne, boi, maminha, grelhada/assada, s/ óleo, c/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=GRt2qxlUsjUdF98g%2Fe7Mrw%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0594F",
+      "name": "Carne, boi, maminha, s/ gordura, assada, recheado - cebola, pimentão, tomate, linguiça calabresa, c/ pimenta-do-reino, s/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=gZoHCnNdrv8HjBRuCk2%2F7g%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0593F",
+      "name": "Carne, boi, maminha, s/ gordura, assada, recheado - cebola, pimentão, tomate, linguiça calabresa*, c/ pimenta-do-reino, c/ sal, Brasil",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=5O0auyUxufT%2F2yBuYMbk1A%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0041F",
+      "name": "Carne, bovina, maminha, s/ gordura, grelhada, s/ óleo, s/ sal, Brasil",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=%2FKvGOhnQMXKTiNySeM3Iwg%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC1079F",
+      "name": "Carne, cabrito, víscera, pulmão, crua (dado importado)",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=JnujwgY0Gh37aDSl8F3qCA%3D%3D",
+      "reasons": [
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0863F",
+      "name": "Carne, coelho, cozida, s/ óleo, c/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=yPkpoK2AmSnm1Kk9qHU5XQ%3D%3D",
+      "reasons": [
+        "Ácidos graxos trans excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0862F",
+      "name": "Carne, coelho, cozida, s/ óleo, s/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=STsZHojVn648403%2F3wHi2Q%3D%3D",
+      "reasons": [
+        "Ácidos graxos trans excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0860F",
+      "name": "Carne, porco, cozida, s/ óleo, s/ sal",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=elFqC49JjBDLdcKeDfc%2F8A%3D%3D",
+      "reasons": [
+        "Ácidos graxos trans excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC1144B",
+      "name": "Cogumelo, refogado (c/ óleo de soja, cebola e alho), s/ sal, Brasil [média de 3 tipos - Shimeji (ostra), Paris e Shiitake (shitake)]",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=brkck1ClybTqWrBnQi%2FG%2FA%3D%3D",
+      "reasons": [
+        "Carboidrato total: 219 g por 100 g"
+      ]
+    },
+    {
+      "code": "BRC0037U",
+      "name": "Linhaça, farinha (média de diferentes tipos), Brasil",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=8WR%2BfnQda4TIEiv9QJ%2FZJg%3D%3D",
+      "reasons": [
+        "Umidade: 241 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0124A",
+      "name": "Milho, amido, cru (maisena), Brasil",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=ujebGEB16u0JbCS4463WAg%3D%3D",
+      "reasons": [
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0269C",
+      "name": "Mirtilo, desidratado (dado importado)",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=jxZkUOYVQpsAb7Wo8pSr0Q%3D%3D",
+      "reasons": [
+        "Ácidos graxos monoinsaturados: 405 g por 100 g",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC1089A",
+      "name": "Pão, trigo, integral, c/ chia, c/ macadâmia",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=vQUuroD%2FnWKpf%2BdLM14u9w%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados: 101 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0167A",
+      "name": "Pastel, c/ recheio de queijo, frito, artesanal, Brasil",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=Tnfuf5sJnsZYzTRXO1deFA%3D%3D",
+      "reasons": [
+        "Sal de adição: 121 g por 100 g"
+      ]
+    },
+    {
+      "code": "BRC0053N",
+      "name": "Peixe, água salgada, atum, sólido, conserva, light, Brasil",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=ierRv4JoImkPr%2Bijkfg2iw%3D%3D",
+      "reasons": [
+        "Ácidos graxos saturados excede lipídios totais na ficha",
+        "Ácidos graxos monoinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC0059N",
+      "name": "Sorvete, industrializado, dietético (dado importado)",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=z43g9yjNWuIO7a65Z306zA%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC1090A",
+      "name": "Vitamina, c/ bebida vegetal à base de arroz, c/ banana, mamão e abacate, c/ açúcar mascavo",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=COEyo5KrYpd0txuidg0G%2Fg%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados: 166 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    },
+    {
+      "code": "BRC1091A",
+      "name": "Vitamina, c/ bebida vegetal à base de arroz, c/ banana, mamão e abacate, s/ açúcar",
+      "reference": "https://www.tbca.net.br/base-dados/int_composicao_alimentos.php?n0REd3kv7e86D%2BViXWYUnQ%3D%3D=egk7tamlbZ0lDq1sY3CB4Q%3D%3D",
+      "reasons": [
+        "Ácidos graxos poliinsaturados: 170 g por 100 g",
+        "Ácidos graxos poliinsaturados excede lipídios totais na ficha"
+      ]
+    }
+  ],
+  "note": "Revisão aritmética não equivale à validação nutricional. Sem ajuste dos valores da fonte. Açúcar adicionado não representa açúcar total. Edição deve ser conferida na fonte."
+}
