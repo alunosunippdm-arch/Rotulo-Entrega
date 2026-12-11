@@ -1,0 +1,16 @@
+{
+  "name": "rotulo-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.3.0 <25"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test *.test.mjs",
+    "check:database": "node --env-file-if-exists=.env check-postgres.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  }
+}
