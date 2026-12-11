@@ -1,0 +1,16 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const packagePath = path.join(root, 'node_modules/expo-dev-launcher/package.json');
+if (!fs.existsSync(packagePath)) process.exit(0);
+if (JSON.parse(fs.readFileSync(packagePath, 'utf8')).version !== '57.0.16') process.exit(0);
+const target = path.join(path.dirname(packagePath), 'android/src/debug/java/expo/modules/devlauncher/DevLauncherController.kt');
+const patch = fs.readFileSync(path.join(root, 'patches/expo-dev-launcher@57.0.16.patch'), 'utf8');
+const lines = patch.slice(patch.indexOf('@@')).split('\n').slice(1);
+const before = lines.filter(line => line.startsWith(' ') || line.startsWith('-')).map(line => line.slice(1)).join('\n');
+const after = lines.filter(line => line.startsWith(' ') || line.startsWith('+')).map(line => line.slice(1)).join('\n');
+const source = fs.readFileSync(target, 'utf8');
+if (source.includes(after)) process.exit(0);
+if (!source.includes(before)) throw new Error('A correção nativa não corresponde ao expo-dev-launcher instalado. Preserve este erro para revisão.');
+fs.writeFileSync(target, source.replace(before, after));
+console.log('Correção Android preservada para expo-dev-launcher 57.0.16.');
